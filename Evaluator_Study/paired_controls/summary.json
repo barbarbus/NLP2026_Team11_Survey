@@ -1,0 +1,541 @@
+{
+  "pairs": 24,
+  "source_count": 32,
+  "methods": {
+    "qwen": {
+      "pairs_correct": 23,
+      "positive_verdicts": {
+        "SUPPORTED": 24
+      },
+      "negative_verdicts": {
+        "UNSUPPORTED": 23,
+        "SUPPORTED": 1
+      },
+      "both_correct_by_kind": {
+        "condition": 7,
+        "entity": 8,
+        "number": 8
+      }
+    },
+    "nemo": {
+      "pairs_correct": 24,
+      "positive_verdicts": {
+        "SUPPORTED": 24
+      },
+      "negative_verdicts": {
+        "UNSUPPORTED": 24
+      },
+      "both_correct_by_kind": {
+        "condition": 8,
+        "entity": 8,
+        "number": 8
+      }
+    },
+    "nli": {
+      "ordering": {
+        "correct": 16,
+        "reversed": 8
+      },
+      "mean_margin": 0.04492295362676183,
+      "correct_by_kind": {
+        "condition": 3,
+        "entity": 5,
+        "number": 8
+      }
+    }
+  },
+  "matched_judge_pair_correctness_qwen_then_nemo": {
+    "11": 23,
+    "01": 1
+  },
+  "judge_verdict_agreement_count": 47,
+  "detail": [
+    {
+      "pair": 1,
+      "kind": "entity",
+      "good": "P034",
+      "bad": "P047",
+      "qwen": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nemo": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nli": {
+        "margin": 0.1937712556682527,
+        "ordering": "correct"
+      }
+    },
+    {
+      "pair": 2,
+      "kind": "entity",
+      "good": "P019",
+      "bad": "P012",
+      "qwen": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nemo": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nli": {
+        "margin": 0.07959813345223665,
+        "ordering": "correct"
+      }
+    },
+    {
+      "pair": 3,
+      "kind": "entity",
+      "good": "P002",
+      "bad": "P006",
+      "qwen": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nemo": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nli": {
+        "margin": -0.048361992463469505,
+        "ordering": "reversed"
+      }
+    },
+    {
+      "pair": 4,
+      "kind": "entity",
+      "good": "P046",
+      "bad": "P010",
+      "qwen": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nemo": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nli": {
+        "margin": -0.015486348420381546,
+        "ordering": "reversed"
+      }
+    },
+    {
+      "pair": 5,
+      "kind": "entity",
+      "good": "P027",
+      "bad": "P025",
+      "qwen": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nemo": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nli": {
+        "margin": 0.04235254321247339,
+        "ordering": "correct"
+      }
+    },
+    {
+      "pair": 6,
+      "kind": "entity",
+      "good": "P048",
+      "bad": "P041",
+      "qwen": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nemo": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nli": {
+        "margin": -0.03525114804506302,
+        "ordering": "reversed"
+      }
+    },
+    {
+      "pair": 7,
+      "kind": "entity",
+      "good": "P023",
+      "bad": "P035",
+      "qwen": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nemo": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nli": {
+        "margin": 0.10302378097549081,
+        "ordering": "correct"
+      }
+    },
+    {
+      "pair": 8,
+      "kind": "entity",
+      "good": "P045",
+      "bad": "P011",
+      "qwen": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nemo": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nli": {
+        "margin": 0.03768131136894226,
+        "ordering": "correct"
+      }
+    },
+    {
+      "pair": 9,
+      "kind": "number",
+      "good": "P003",
+      "bad": "P039",
+      "qwen": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nemo": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nli": {
+        "margin": 0.09859868884086609,
+        "ordering": "correct"
+      }
+    },
+    {
+      "pair": 10,
+      "kind": "number",
+      "good": "P030",
+      "bad": "P038",
+      "qwen": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nemo": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nli": {
+        "margin": 0.24205845594406128,
+        "ordering": "correct"
+      }
+    },
+    {
+      "pair": 11,
+      "kind": "number",
+      "good": "P043",
+      "bad": "P018",
+      "qwen": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nemo": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nli": {
+        "margin": 0.055141329765319824,
+        "ordering": "correct"
+      }
+    },
+    {
+      "pair": 12,
+      "kind": "number",
+      "good": "P032",
+      "bad": "P021",
+      "qwen": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nemo": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nli": {
+        "margin": 0.2366047203540802,
+        "ordering": "correct"
+      }
+    },
+    {
+      "pair": 13,
+      "kind": "number",
+      "good": "P015",
+      "bad": "P037",
+      "qwen": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nemo": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nli": {
+        "margin": 0.014521986246109009,
+        "ordering": "correct"
+      }
+    },
+    {
+      "pair": 14,
+      "kind": "number",
+      "good": "P042",
+      "bad": "P040",
+      "qwen": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nemo": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nli": {
+        "margin": 0.015892714262008667,
+        "ordering": "correct"
+      }
+    },
+    {
+      "pair": 15,
+      "kind": "number",
+      "good": "P007",
+      "bad": "P008",
+      "qwen": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nemo": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nli": {
+        "margin": 0.14726442098617554,
+        "ordering": "correct"
+      }
+    },
+    {
+      "pair": 16,
+      "kind": "number",
+      "good": "P044",
+      "bad": "P022",
+      "qwen": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nemo": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nli": {
+        "margin": 0.4903400130569935,
+        "ordering": "correct"
+      }
+    },
+    {
+      "pair": 17,
+      "kind": "condition",
+      "good": "P036",
+      "bad": "P026",
+      "qwen": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nemo": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nli": {
+        "margin": -0.09845152497291565,
+        "ordering": "reversed"
+      }
+    },
+    {
+      "pair": 18,
+      "kind": "condition",
+      "good": "P020",
+      "bad": "P004",
+      "qwen": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nemo": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nli": {
+        "margin": -0.2734924405813217,
+        "ordering": "reversed"
+      }
+    },
+    {
+      "pair": 19,
+      "kind": "condition",
+      "good": "P009",
+      "bad": "P029",
+      "qwen": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nemo": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nli": {
+        "margin": 0.019561827182769775,
+        "ordering": "correct"
+      }
+    },
+    {
+      "pair": 20,
+      "kind": "condition",
+      "good": "P033",
+      "bad": "P014",
+      "qwen": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nemo": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nli": {
+        "margin": -0.0651962161064148,
+        "ordering": "reversed"
+      }
+    },
+    {
+      "pair": 21,
+      "kind": "condition",
+      "good": "P017",
+      "bad": "P028",
+      "qwen": {
+        "positive": "SUPPORTED",
+        "negative": "SUPPORTED",
+        "both_correct": false
+      },
+      "nemo": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nli": {
+        "margin": 0.019198596477508545,
+        "ordering": "correct"
+      }
+    },
+    {
+      "pair": 22,
+      "kind": "condition",
+      "good": "P024",
+      "bad": "P001",
+      "qwen": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nemo": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nli": {
+        "margin": 0.035348594188690186,
+        "ordering": "correct"
+      }
+    },
+    {
+      "pair": 23,
+      "kind": "condition",
+      "good": "P005",
+      "bad": "P013",
+      "qwen": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nemo": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nli": {
+        "margin": -0.007212519645690918,
+        "ordering": "reversed"
+      }
+    },
+    {
+      "pair": 24,
+      "kind": "condition",
+      "good": "P031",
+      "bad": "P016",
+      "qwen": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nemo": {
+        "positive": "SUPPORTED",
+        "negative": "UNSUPPORTED",
+        "both_correct": true
+      },
+      "nli": {
+        "margin": -0.20935529470443726,
+        "ordering": "reversed"
+      }
+    }
+  ],
+  "verification": [
+    "reference reconstructed from evidence",
+    "pair and source identities checked",
+    "request hashes checked",
+    "judge inputs match except model",
+    "NLI input hashes checked"
+  ]
+}

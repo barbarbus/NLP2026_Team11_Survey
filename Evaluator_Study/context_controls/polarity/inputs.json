@@ -1,0 +1,1934 @@
+[
+  {
+    "id": "P002",
+    "question": "What is the proposed claim about Cabo's Baja Grill & Cantina's outdoor seating?",
+    "answer": "Cabo's Baja Grill & Cantina offers outdoor seating.",
+    "evidence": [
+      {
+        "name": "Valentino's Take N Bake Pizza",
+        "address": "4421 Hollister Ave",
+        "city": "Santa Barbara",
+        "state": "CA",
+        "categories": "Salad, Sandwiches, Restaurants, Pizza",
+        "hours": {
+          "Monday": "0:0-0:0",
+          "Tuesday": "11:0-19:0",
+          "Wednesday": "11:0-19:0",
+          "Thursday": "11:0-19:0",
+          "Friday": "11:0-19:0",
+          "Saturday": "11:0-19:0"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": false,
+            "validated": false,
+            "lot": true,
+            "valet": false
+          },
+          "RestaurantsReservations": false,
+          "OutdoorSeating": false,
+          "WiFi": "no",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": {
+            "divey": false,
+            "hipster": false,
+            "casual": true,
+            "touristy": false,
+            "trendy": false,
+            "intimate": null,
+            "romantic": false,
+            "classy": false,
+            "upscale": false
+          }
+        },
+        "business_stars": 4.5,
+        "review_info": [
+          {
+            "review_stars": 5.0,
+            "review_date": "2022-01-11 23:03:52",
+            "review_text": "I don't know what took me so long to find this place but I love it. First off, they don't just make pizzas to go, they make amazing sandwiches! The Italian sub is by far my favorite. The rolls taste fresh and the meats are perfect! The combination of everything in the sandwich is just amazing! I'm not even a fan of sandwiches but this is my first choice of food there! \n\nOkay so the pizzas. I used to question why anyone would want to make their own pizza. Isn't the point to pay for someone to do the work for you? I moved beyond my high maintenance thinking after eating a pizza at a friend's house. It's NOT that difficult to throw it in the oven and the instructions are right on the packaging. The pizza came out of the oven smelling amazing and it was perfectly cooked! I took a bite and my goodness! Fresh baked pizza with little work put in! No cold pizza getting delivered to your house...just a yummy pizza perfectly cooked. And you can pick it up any time, put it in the fridge, and baked when you're ready for dinner! Genius! I appreciate the fresh ingredients and warm pizza. I can't pick a favorite pizza because they've all been amazing. Just go try one then try a second then a third...you won't regret it!"
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2021-10-03 17:57:44",
+            "review_text": "Always can depend on Valentino's for delicious food! Have been coming here since I was a kid and the food has consistently been tasty over all these years! Great sandwiches, pizzas and salads!"
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2021-08-25 06:17:29",
+            "review_text": "Hands down Shayre is an angel! This was our second time ordering a bulk order from this establishment and she got it done! We ordered 120 half sandwiches (100 turkey and 20 veggie) for new student orientation. She informed me that early bread deliveries recently have been tight bc of the pandemic, but the sandwiches were prepared and ready to go when I arrived! Shayre is such a sweet, hardworking individual and I highly recommend Valentino's for any event!"
+          }
+        ]
+      },
+      {
+        "name": "Cabo's Baja Grill & Cantina",
+        "address": "5096 Carpinteria Ave",
+        "city": "Carpinteria",
+        "state": "CA",
+        "categories": "Restaurants, Mexican",
+        "hours": null,
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": true,
+            "validated": false,
+            "lot": false,
+            "valet": false
+          },
+          "RestaurantsReservations": false,
+          "OutdoorSeating": true,
+          "WiFi": "no",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": {
+            "romantic": false,
+            "intimate": false,
+            "classy": false,
+            "hipster": false,
+            "divey": false,
+            "touristy": false,
+            "trendy": false,
+            "upscale": false,
+            "casual": true
+          }
+        },
+        "business_stars": 3.0,
+        "review_info": [
+          {
+            "review_stars": 5.0,
+            "review_date": "2015-02-23 02:01:38",
+            "review_text": "Loving the new restaurant Cielo in Carpinteria! Looks amazing, food was perfect and great prices! Service was five star and the pricing was 2 star but tasted 5 star!!!!! I'll definitely be back :))"
+          },
+          {
+            "review_stars": 3.0,
+            "review_date": "2015-02-21 03:27:48",
+            "review_text": "CBG is out of business.  It is now Cielo.  There is a full bar, and the menu is a mix of flatbreads, burgers, tex-mex, assorted appetizers.  There is inside and outside seating.  Bar has 8 spaces so get there early.  I did not have a cocktail so I cannot comment on the bartenders mixing skills. Except I did observe the pop rocks martini...hmmm childhood memories ;)\nI had the steak flatbread with onions and cheese.  Crust was paper thin and the steak was good but I was disappointed by a lack of seasoning.  The steak flatbread was overpriced for what you get.  The trip tip plate (tri tip, beans, rice and tortillas ) for 8 dollars looked like a better deal."
+          },
+          {
+            "review_stars": 2.0,
+            "review_date": "2015-02-20 22:15:34",
+            "review_text": "Today's agenda:  1. Head to Carpinteria  2. Try out the new Cielo's restaurant  3. Get food poisoning\n\nTrust me this was NOT the intention.\n\nMy wife and I were so excited when Cielo's finally opened it's doors to the public after weeks of renovations after the take over of Cabo's.  Cabos' was one of our favorite go to spots for lunch and were hoping that Cielo's captured us as a regular the way it's predecessor did.\n\nWhen we arrived we did notice the positives. The interior was definitely upgraded as the booths give it a more restaurant ambiance.  The bathrooms were nicely done and very clean.\n\nWe sat in the front patio overlooking Carpinteria Blvd and took our first look at the new menus.  First thing we notice were the prices were about 25% higher than Cabos which is cool if the food warranted that price.  It's the standard beach diner fare with a bit of a higher end take on it.  Sliders, burgers, chicken plates, salads, apps, etc.   Were were disappointed at the price of the drinks (house margs were $10) and NO pitchers of margs anymore!  That sucked as that was one of the highlights of Cabos.   \n\nFirst time there we ordered the sliders.  Not bad but not great.  Heavy jalapeno overrode the beefy flavor of the meat.  They had a nice dessert menu and we ordered the carrot cake.  Not bad but the server had no idea where it was sourced from.  \n\nThe 2nd time we came we ordered the 1/4 chicken plate as that was our favorite dish at Cabo's.  Nightmare thru and thru.  Our plates arrived and we just looked at each other as the rice was in clumps.  Literally.  The rice and beans were cold to the touch and when we cut into the chicken it was RAW.   Dark pink RAW.  We called over the server and she apologized and took it back.  The same plates were returned with the same pieces of chicken grilled to a near burnt crisp (chefs revenge I'm guessing) and the rice and beans were still cold.  We called over the server to let her know and one of the owners came over to apologize.   We told her that we REALLY want to like this place as we LOVED Cabo's but the standards of the restaurant need to start with the standards in the kitchen and there is just NO care for the food here.  Even the cold beans had no flavor.  I texted my brother that we were here and his reply was \"nice patio...terrible food\".  \n\nAnyway unfortunately unless there are some major changes in the kitchen I'm never coming back to Cielo's.   Post script the only reason I gave it 2 stars instead of 1 was the server was VERY nice and very helpful"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P006",
+    "question": "What is the proposed claim about Cabo's Baja Grill & Cantina's outdoor seating?",
+    "answer": "Cabo's Baja Grill & Cantina does not offer outdoor seating.",
+    "evidence": [
+      {
+        "name": "Valentino's Take N Bake Pizza",
+        "address": "4421 Hollister Ave",
+        "city": "Santa Barbara",
+        "state": "CA",
+        "categories": "Salad, Sandwiches, Restaurants, Pizza",
+        "hours": {
+          "Monday": "0:0-0:0",
+          "Tuesday": "11:0-19:0",
+          "Wednesday": "11:0-19:0",
+          "Thursday": "11:0-19:0",
+          "Friday": "11:0-19:0",
+          "Saturday": "11:0-19:0"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": false,
+            "validated": false,
+            "lot": true,
+            "valet": false
+          },
+          "RestaurantsReservations": false,
+          "OutdoorSeating": false,
+          "WiFi": "no",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": {
+            "divey": false,
+            "hipster": false,
+            "casual": true,
+            "touristy": false,
+            "trendy": false,
+            "intimate": null,
+            "romantic": false,
+            "classy": false,
+            "upscale": false
+          }
+        },
+        "business_stars": 4.5,
+        "review_info": [
+          {
+            "review_stars": 5.0,
+            "review_date": "2022-01-11 23:03:52",
+            "review_text": "I don't know what took me so long to find this place but I love it. First off, they don't just make pizzas to go, they make amazing sandwiches! The Italian sub is by far my favorite. The rolls taste fresh and the meats are perfect! The combination of everything in the sandwich is just amazing! I'm not even a fan of sandwiches but this is my first choice of food there! \n\nOkay so the pizzas. I used to question why anyone would want to make their own pizza. Isn't the point to pay for someone to do the work for you? I moved beyond my high maintenance thinking after eating a pizza at a friend's house. It's NOT that difficult to throw it in the oven and the instructions are right on the packaging. The pizza came out of the oven smelling amazing and it was perfectly cooked! I took a bite and my goodness! Fresh baked pizza with little work put in! No cold pizza getting delivered to your house...just a yummy pizza perfectly cooked. And you can pick it up any time, put it in the fridge, and baked when you're ready for dinner! Genius! I appreciate the fresh ingredients and warm pizza. I can't pick a favorite pizza because they've all been amazing. Just go try one then try a second then a third...you won't regret it!"
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2021-10-03 17:57:44",
+            "review_text": "Always can depend on Valentino's for delicious food! Have been coming here since I was a kid and the food has consistently been tasty over all these years! Great sandwiches, pizzas and salads!"
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2021-08-25 06:17:29",
+            "review_text": "Hands down Shayre is an angel! This was our second time ordering a bulk order from this establishment and she got it done! We ordered 120 half sandwiches (100 turkey and 20 veggie) for new student orientation. She informed me that early bread deliveries recently have been tight bc of the pandemic, but the sandwiches were prepared and ready to go when I arrived! Shayre is such a sweet, hardworking individual and I highly recommend Valentino's for any event!"
+          }
+        ]
+      },
+      {
+        "name": "Cabo's Baja Grill & Cantina",
+        "address": "5096 Carpinteria Ave",
+        "city": "Carpinteria",
+        "state": "CA",
+        "categories": "Restaurants, Mexican",
+        "hours": null,
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": true,
+            "validated": false,
+            "lot": false,
+            "valet": false
+          },
+          "RestaurantsReservations": false,
+          "OutdoorSeating": true,
+          "WiFi": "no",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": {
+            "romantic": false,
+            "intimate": false,
+            "classy": false,
+            "hipster": false,
+            "divey": false,
+            "touristy": false,
+            "trendy": false,
+            "upscale": false,
+            "casual": true
+          }
+        },
+        "business_stars": 3.0,
+        "review_info": [
+          {
+            "review_stars": 5.0,
+            "review_date": "2015-02-23 02:01:38",
+            "review_text": "Loving the new restaurant Cielo in Carpinteria! Looks amazing, food was perfect and great prices! Service was five star and the pricing was 2 star but tasted 5 star!!!!! I'll definitely be back :))"
+          },
+          {
+            "review_stars": 3.0,
+            "review_date": "2015-02-21 03:27:48",
+            "review_text": "CBG is out of business.  It is now Cielo.  There is a full bar, and the menu is a mix of flatbreads, burgers, tex-mex, assorted appetizers.  There is inside and outside seating.  Bar has 8 spaces so get there early.  I did not have a cocktail so I cannot comment on the bartenders mixing skills. Except I did observe the pop rocks martini...hmmm childhood memories ;)\nI had the steak flatbread with onions and cheese.  Crust was paper thin and the steak was good but I was disappointed by a lack of seasoning.  The steak flatbread was overpriced for what you get.  The trip tip plate (tri tip, beans, rice and tortillas ) for 8 dollars looked like a better deal."
+          },
+          {
+            "review_stars": 2.0,
+            "review_date": "2015-02-20 22:15:34",
+            "review_text": "Today's agenda:  1. Head to Carpinteria  2. Try out the new Cielo's restaurant  3. Get food poisoning\n\nTrust me this was NOT the intention.\n\nMy wife and I were so excited when Cielo's finally opened it's doors to the public after weeks of renovations after the take over of Cabo's.  Cabos' was one of our favorite go to spots for lunch and were hoping that Cielo's captured us as a regular the way it's predecessor did.\n\nWhen we arrived we did notice the positives. The interior was definitely upgraded as the booths give it a more restaurant ambiance.  The bathrooms were nicely done and very clean.\n\nWe sat in the front patio overlooking Carpinteria Blvd and took our first look at the new menus.  First thing we notice were the prices were about 25% higher than Cabos which is cool if the food warranted that price.  It's the standard beach diner fare with a bit of a higher end take on it.  Sliders, burgers, chicken plates, salads, apps, etc.   Were were disappointed at the price of the drinks (house margs were $10) and NO pitchers of margs anymore!  That sucked as that was one of the highlights of Cabos.   \n\nFirst time there we ordered the sliders.  Not bad but not great.  Heavy jalapeno overrode the beefy flavor of the meat.  They had a nice dessert menu and we ordered the carrot cake.  Not bad but the server had no idea where it was sourced from.  \n\nThe 2nd time we came we ordered the 1/4 chicken plate as that was our favorite dish at Cabo's.  Nightmare thru and thru.  Our plates arrived and we just looked at each other as the rice was in clumps.  Literally.  The rice and beans were cold to the touch and when we cut into the chicken it was RAW.   Dark pink RAW.  We called over the server and she apologized and took it back.  The same plates were returned with the same pieces of chicken grilled to a near burnt crisp (chefs revenge I'm guessing) and the rice and beans were still cold.  We called over the server to let her know and one of the owners came over to apologize.   We told her that we REALLY want to like this place as we LOVED Cabo's but the standards of the restaurant need to start with the standards in the kitchen and there is just NO care for the food here.  Even the cold beans had no flavor.  I texted my brother that we were here and his reply was \"nice patio...terrible food\".  \n\nAnyway unfortunately unless there are some major changes in the kitchen I'm never coming back to Cielo's.   Post script the only reason I gave it 2 stars instead of 1 was the server was VERY nice and very helpful"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P010",
+    "question": "What is the proposed claim about Subway's outdoor seating?",
+    "answer": "Subway does not offer outdoor seating.",
+    "evidence": [
+      {
+        "name": "Rusty's Pizza Parlor",
+        "address": "232 W Carrillo St",
+        "city": "Santa Barbara",
+        "state": "CA",
+        "categories": "Restaurants, Pizza, Salad, Chicken Wings",
+        "hours": {
+          "Monday": "0:0-0:0",
+          "Tuesday": "11:0-20:0",
+          "Wednesday": "11:0-0:0",
+          "Thursday": "11:0-0:0",
+          "Friday": "11:0-0:0",
+          "Saturday": "11:0-0:0",
+          "Sunday": "11:0-0:0"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": true,
+            "validated": false,
+            "lot": true,
+            "valet": false
+          },
+          "RestaurantsReservations": true,
+          "OutdoorSeating": false,
+          "WiFi": "no",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": {
+            "divey": false,
+            "hipster": false,
+            "casual": true,
+            "touristy": false,
+            "trendy": false,
+            "intimate": false,
+            "romantic": false,
+            "classy": false,
+            "upscale": false
+          }
+        },
+        "business_stars": 3.0,
+        "review_info": [
+          {
+            "review_stars": 1.0,
+            "review_date": "2022-01-04 01:12:57",
+            "review_text": "The night of the issue with my pizza, I went to their website and left a description of what happened. As of today, I have not had a response via email or phone. \n\nThat certainly sums it all up, unfortunately."
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2021-12-31 02:04:39",
+            "review_text": "Rustys is great for family and quick family dinners. A little salty so you will be up all night but the pizza is definitely worth it!"
+          },
+          {
+            "review_stars": 1.0,
+            "review_date": "2021-12-27 23:44:13",
+            "review_text": "So, I placed an order last night with Rusty's off of Carrillo for delivery, as I had many times over the last decades (SB local). I was VERY specific in my delivery details, as my house is behind the main house on the property. I am unit A. About an hour later, my neighbor knocked on my door and was holding my pizza. He told me that he found it on his back porch. I was stunned, but, thankful that he found it. \n\nI took the pizza inside and when I opened the box, the pizza was cold (no surprise) and there was a piece missing. Yep, somebody had eaten a piece of it. I know it wasn't my neighbor, which means it was likely the driver (?), or maybe it was done at the pizza joint and he didn't check the box?? Either way, I was completely disgusted. We are in the middle of a pandemic and somebody touched/ate my food.  UGH. \n\nI called and spoke with a supervisor (Jonathan) and told him the story and told him that the pizza was on my front porch, as I refused to eat it and refused to order a replacement (I just didn't trust them not to mess with my food.) The driver came back and grabbed the pizza and I am supposed to be getting a refund. We'll see if that really happens. \n\nI will not order food from them again, which makes me sad. I have a 40+ year history of patronage at Rustys, but, this is not okay. Too bad."
+          }
+        ]
+      },
+      {
+        "name": "Subway",
+        "address": "888 Embarcadero Del Norte, Ste C",
+        "city": "Isla Vista",
+        "state": "CA",
+        "categories": "Restaurants, Sandwiches, Fast Food",
+        "hours": {
+          "Monday": "7:0-22:0",
+          "Tuesday": "7:0-22:0",
+          "Wednesday": "7:0-22:0",
+          "Thursday": "7:0-22:0",
+          "Friday": "7:0-22:0",
+          "Saturday": "8:0-22:0",
+          "Sunday": "8:0-22:0"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": false,
+            "validated": false,
+            "lot": false,
+            "valet": false
+          },
+          "RestaurantsReservations": false,
+          "OutdoorSeating": true,
+          "WiFi": null,
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": {
+            "touristy": false,
+            "hipster": false,
+            "romantic": false,
+            "divey": false,
+            "intimate": false,
+            "trendy": false,
+            "upscale": false,
+            "classy": false,
+            "casual": false
+          }
+        },
+        "business_stars": 2.5,
+        "review_info": [
+          {
+            "review_stars": 2.0,
+            "review_date": "2020-11-12 20:59:16",
+            "review_text": "The girls were helpful and friendly \nBut 2 customers were not wearing mask\n11/12/20 12:45 pm\nWe were not happy there very not requesting\nA mask or no service in iv"
+          },
+          {
+            "review_stars": 1.0,
+            "review_date": "2020-09-01 21:22:37",
+            "review_text": "Reviewer: Ed F. from Central Valley, CA \nWe visit our UCSB son often and shop at the grocery store around the corner from this Subway. We stopped in for lunch one day and wanted to 1st wash up and use the rest room. It appeared that it was not occupied however we asked 1st. We were told (with no disrespect to the culture but with a difficult to understand accent) that it was \"out of order\" we sensed differently since we saw someone exit the room after obviously using the facility. What? An employee can use the restroom and exit while picking away but lie to us about it being out of order? Too late to simply walk out since my son had already ordered and paid but my wife and I obviously changed our minds about ordering after seeing this employee exiting the restroom while picking for whatever. At least he put on his pocketed pre used plastic gloves when he returned to prepare food."
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2020-06-03 20:24:39",
+            "review_text": "I have always had good service here and every once in a while they add a free cookie to a delivery meal. All-in-all an above average subway."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P011",
+    "question": "What is the proposed claim about Blaze Pizza's outdoor seating?",
+    "answer": "Blaze Pizza does not offer outdoor seating.",
+    "evidence": [
+      {
+        "name": "Blaze Pizza",
+        "address": "6546 Pardall Rd",
+        "city": "Goleta",
+        "state": "CA",
+        "categories": "Pizza, Gluten-Free, Salad, Restaurants, Fast Food",
+        "hours": {
+          "Monday": "11:0-20:0",
+          "Tuesday": "11:0-20:0",
+          "Wednesday": "11:0-20:0",
+          "Thursday": "11:0-20:0",
+          "Friday": "11:0-21:0",
+          "Saturday": "11:0-21:0",
+          "Sunday": "11:0-20:0"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": true,
+            "validated": false,
+            "lot": false,
+            "valet": false
+          },
+          "RestaurantsReservations": false,
+          "OutdoorSeating": true,
+          "WiFi": "no",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": {
+            "romantic": false,
+            "intimate": false,
+            "classy": false,
+            "hipster": false,
+            "divey": false,
+            "touristy": false,
+            "trendy": false,
+            "upscale": false,
+            "casual": true
+          }
+        },
+        "business_stars": 3.5,
+        "review_info": [
+          {
+            "review_stars": 3.0,
+            "review_date": "2020-09-21 05:24:25",
+            "review_text": "Their pizzas are quite nice. Unlimited toppings for a personal size pizza is a model I personally love, especially since their pizzas are priced reasonably at just under $10. While Blaze is inferior to Pieology, it offers a nice alternative that is closer to campus for UCSB students. In terms of taste, Pieology is slightly better with their dough in that they brush it with a layer of oil before hand so the crust turns out more tasty and less dry. However, Blaze Pizza still taste great overall, especially if you take the time to build your own to your liking. Their Lemonade is also very nicely flavored. \n\nOne issue I have with the store is that the floor is incredibly sticky during the time I went, which raises concerns about cleanliness."
+          },
+          {
+            "review_stars": 1.0,
+            "review_date": "2020-07-14 03:38:54",
+            "review_text": "I just want to warn everyone that NO ONE in Blaze was wearing gloves and one person who came in from the back kept putting their mask on and off near the food. \n\nI used to come here all the time during the school year, but today, I just had such a terrible experience. The man making our pizza made a snarky remark when I asked him for a onions and was quite hostile when I was confused about placing the card in the container instead of handing it to him during the transaction. \n\nBlaze needs to get their act together or they can easily get shut down due to these conditions and the behavior their employees have towards their customers."
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2020-04-26 02:27:12",
+            "review_text": "Very grateful for blaze pizza to be open during this time. The workers wore their mask during work, and every time they made a new pizza, they wore a different glove to ensure there is no contamination. I felt very welcomed and comfortable here and the portions they give for the pizza toppings were very generous. Overall, thankful and would come back!"
+          }
+        ]
+      },
+      {
+        "name": "Ming Dynasty Restaurant",
+        "address": "290 Storke Rd, Ste G",
+        "city": "Goleta",
+        "state": "CA",
+        "categories": "Restaurants, Mongolian, Chinese",
+        "hours": {
+          "Monday": "11:0-21:30",
+          "Tuesday": "11:0-21:30",
+          "Thursday": "11:0-21:30",
+          "Friday": "11:0-22:0",
+          "Saturday": "11:30-22:0",
+          "Sunday": "11:30-21:30"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": true,
+            "street": false,
+            "validated": true,
+            "lot": true,
+            "valet": false
+          },
+          "RestaurantsReservations": true,
+          "OutdoorSeating": false,
+          "WiFi": "no",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": {
+            "romantic": false,
+            "intimate": false,
+            "touristy": false,
+            "hipster": false,
+            "divey": false,
+            "classy": false,
+            "trendy": false,
+            "upscale": false,
+            "casual": true
+          }
+        },
+        "business_stars": 3.0,
+        "review_info": [
+          {
+            "review_stars": 1.0,
+            "review_date": "2019-09-24 04:12:09",
+            "review_text": "Been here a few times because there are really not that many Chinese foods in town. The food overall was on the salty side, but not as bad as the mandarin palace on la cumbre. The food was also pretty oily but okay for once in a while. Watch out for old waitress trying to persuade you into ordering expensive dish. We got tricked one time and ended up ordering roasted duck but we just wanted a bowl of noodles in the first place. Never going back again!"
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2019-08-31 21:47:01",
+            "review_text": "Best Chinese food and buffet in town. A wide variety of choices, all very tasty. Good service. To be concise, an eating experience I've yet to have anywhere else They will be missed."
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2019-08-27 02:38:00",
+            "review_text": "Just had dinner here with some friends and family. The service was great. The food was fantastic. I had the buffet and I had many choices. Very sad this place is closing soon. Would have loved to have many more good times here. You will be missed."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P012",
+    "question": "What is the proposed claim about Subway's outdoor seating?",
+    "answer": "Subway offers outdoor seating.",
+    "evidence": [
+      {
+        "name": "Las Aves Cafe",
+        "address": "2220 Bath St",
+        "city": "Santa Barbara",
+        "state": "CA",
+        "categories": "Mexican, Restaurants",
+        "hours": {
+          "Monday": "7:0-21:0",
+          "Tuesday": "7:0-21:0",
+          "Wednesday": "7:0-21:0",
+          "Thursday": "7:0-21:0",
+          "Friday": "7:0-21:0",
+          "Saturday": "7:0-21:0",
+          "Sunday": "7:0-21:0"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": false,
+            "validated": false,
+            "lot": true,
+            "valet": false
+          },
+          "RestaurantsReservations": true,
+          "OutdoorSeating": true,
+          "WiFi": "no",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": {
+            "romantic": false,
+            "intimate": false,
+            "touristy": false,
+            "hipster": false,
+            "divey": false,
+            "classy": false,
+            "trendy": false,
+            "upscale": false,
+            "casual": true
+          }
+        },
+        "business_stars": 3.5,
+        "review_info": [
+          {
+            "review_stars": 5.0,
+            "review_date": "2017-12-09 00:49:10",
+            "review_text": "We loved this place! We stayed at the hotel for a couple of days and had most of our meals here. The staff was great as well as the owner who is really a great guy. I don't understand the negative reviews but I guess that happens time to time."
+          },
+          {
+            "review_stars": 2.0,
+            "review_date": "2015-01-05 17:58:01",
+            "review_text": "This place is really convenient if you're staying at the hotel in the same parking area. I ordered the ribeye and I gotta say the flavor is underwhelming  I guess I expected too much in that it would be steakhouse quality but it's not.  It's more like average coffee shop quality so I'm not impressed. The flavor also was lacking a bit as it's not seasoned all that well."
+          },
+          {
+            "review_stars": 1.0,
+            "review_date": "2014-11-28 21:48:31",
+            "review_text": "I'm not sure how this place is getting good reviews. I'm staying at the hotel because my daughter is hospitalized at cottage. Having to spend Thanksgiving in the hospital really bites but we were with family. My husband didn't want to eat the hospital food so suggested the restaurant. They had a special menu as it was Thanksgiving. I ordered it to go to eat dinner with our daughter. When I got it back to the hospital room I couldn't be more disappointed. $20 plate of barely any food. I let my husband eat mine and I had what the hospital served which was half the price double the food and better quality. I mean there were literally 4 green beans and 3 carrot slices in each container. We will not be eating here ever again. What a rip off."
+          }
+        ]
+      },
+      {
+        "name": "Subway",
+        "address": "5146 Hollister Ave",
+        "city": "Goleta",
+        "state": "CA",
+        "categories": "Fast Food, Restaurants, Sandwiches",
+        "hours": {
+          "Monday": "10:0-20:0",
+          "Tuesday": "10:0-20:0",
+          "Wednesday": "10:0-20:0",
+          "Thursday": "10:0-20:0",
+          "Friday": "10:0-20:0",
+          "Saturday": "10:0-20:0",
+          "Sunday": "10:0-19:0"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": false,
+            "validated": false,
+            "lot": true,
+            "valet": false
+          },
+          "RestaurantsReservations": false,
+          "OutdoorSeating": false,
+          "WiFi": "no",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": {
+            "touristy": null,
+            "hipster": null,
+            "romantic": null,
+            "divey": false,
+            "intimate": null,
+            "trendy": null,
+            "upscale": null,
+            "classy": null,
+            "casual": null
+          }
+        },
+        "business_stars": 1.5,
+        "review_info": [
+          {
+            "review_stars": 1.0,
+            "review_date": "2020-02-26 20:56:00",
+            "review_text": "I wasn't at all impressed by this location. When I first walked in, there was nobody in sight. I noticed that all of the food (especially meat and cheese) seemed old, and crusted over on the edges like it had been sitting for a while. Then I was \"greeted\" by a younger lady who did not say hi and wasn't the most friendly person. There was also an older lady at the register and after I said hello, she replied \"for here or to go\".  Both of the employees did not seem happy and should consider selling the franchise. I didn't get a chance to look at how clean the actual store was, so I can't comment on this. I can say that I won't come back to this location under this ownership and I will instead go to the one over by Trader Joe's on Calle Real."
+          },
+          {
+            "review_stars": 1.0,
+            "review_date": "2020-02-10 20:55:00",
+            "review_text": "I walked in there, they were almost all out of veggies. Then when I went to get ice for my drink black stuff/chunks were coming out with the  ice so I just bought a bottle of coke."
+          },
+          {
+            "review_stars": 1.0,
+            "review_date": "2019-11-22 23:01:33",
+            "review_text": "I would give zero stars if it would be possible .. very unfriendlypeople  !!!it was not pleasant at all to be there !!everywhere else subway is great but unfortunately here.... will never eat again! Dirty place! Dirty tables ..dirty floors with Fett spots!! Was asking for napkins never got some and after we ordered food personal just disappeared and was nobody to ask!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P019",
+    "question": "What is the proposed claim about Subway's outdoor seating?",
+    "answer": "Subway does not offer outdoor seating.",
+    "evidence": [
+      {
+        "name": "Las Aves Cafe",
+        "address": "2220 Bath St",
+        "city": "Santa Barbara",
+        "state": "CA",
+        "categories": "Mexican, Restaurants",
+        "hours": {
+          "Monday": "7:0-21:0",
+          "Tuesday": "7:0-21:0",
+          "Wednesday": "7:0-21:0",
+          "Thursday": "7:0-21:0",
+          "Friday": "7:0-21:0",
+          "Saturday": "7:0-21:0",
+          "Sunday": "7:0-21:0"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": false,
+            "validated": false,
+            "lot": true,
+            "valet": false
+          },
+          "RestaurantsReservations": true,
+          "OutdoorSeating": true,
+          "WiFi": "no",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": {
+            "romantic": false,
+            "intimate": false,
+            "touristy": false,
+            "hipster": false,
+            "divey": false,
+            "classy": false,
+            "trendy": false,
+            "upscale": false,
+            "casual": true
+          }
+        },
+        "business_stars": 3.5,
+        "review_info": [
+          {
+            "review_stars": 5.0,
+            "review_date": "2017-12-09 00:49:10",
+            "review_text": "We loved this place! We stayed at the hotel for a couple of days and had most of our meals here. The staff was great as well as the owner who is really a great guy. I don't understand the negative reviews but I guess that happens time to time."
+          },
+          {
+            "review_stars": 2.0,
+            "review_date": "2015-01-05 17:58:01",
+            "review_text": "This place is really convenient if you're staying at the hotel in the same parking area. I ordered the ribeye and I gotta say the flavor is underwhelming  I guess I expected too much in that it would be steakhouse quality but it's not.  It's more like average coffee shop quality so I'm not impressed. The flavor also was lacking a bit as it's not seasoned all that well."
+          },
+          {
+            "review_stars": 1.0,
+            "review_date": "2014-11-28 21:48:31",
+            "review_text": "I'm not sure how this place is getting good reviews. I'm staying at the hotel because my daughter is hospitalized at cottage. Having to spend Thanksgiving in the hospital really bites but we were with family. My husband didn't want to eat the hospital food so suggested the restaurant. They had a special menu as it was Thanksgiving. I ordered it to go to eat dinner with our daughter. When I got it back to the hospital room I couldn't be more disappointed. $20 plate of barely any food. I let my husband eat mine and I had what the hospital served which was half the price double the food and better quality. I mean there were literally 4 green beans and 3 carrot slices in each container. We will not be eating here ever again. What a rip off."
+          }
+        ]
+      },
+      {
+        "name": "Subway",
+        "address": "5146 Hollister Ave",
+        "city": "Goleta",
+        "state": "CA",
+        "categories": "Fast Food, Restaurants, Sandwiches",
+        "hours": {
+          "Monday": "10:0-20:0",
+          "Tuesday": "10:0-20:0",
+          "Wednesday": "10:0-20:0",
+          "Thursday": "10:0-20:0",
+          "Friday": "10:0-20:0",
+          "Saturday": "10:0-20:0",
+          "Sunday": "10:0-19:0"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": false,
+            "validated": false,
+            "lot": true,
+            "valet": false
+          },
+          "RestaurantsReservations": false,
+          "OutdoorSeating": false,
+          "WiFi": "no",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": {
+            "touristy": null,
+            "hipster": null,
+            "romantic": null,
+            "divey": false,
+            "intimate": null,
+            "trendy": null,
+            "upscale": null,
+            "classy": null,
+            "casual": null
+          }
+        },
+        "business_stars": 1.5,
+        "review_info": [
+          {
+            "review_stars": 1.0,
+            "review_date": "2020-02-26 20:56:00",
+            "review_text": "I wasn't at all impressed by this location. When I first walked in, there was nobody in sight. I noticed that all of the food (especially meat and cheese) seemed old, and crusted over on the edges like it had been sitting for a while. Then I was \"greeted\" by a younger lady who did not say hi and wasn't the most friendly person. There was also an older lady at the register and after I said hello, she replied \"for here or to go\".  Both of the employees did not seem happy and should consider selling the franchise. I didn't get a chance to look at how clean the actual store was, so I can't comment on this. I can say that I won't come back to this location under this ownership and I will instead go to the one over by Trader Joe's on Calle Real."
+          },
+          {
+            "review_stars": 1.0,
+            "review_date": "2020-02-10 20:55:00",
+            "review_text": "I walked in there, they were almost all out of veggies. Then when I went to get ice for my drink black stuff/chunks were coming out with the  ice so I just bought a bottle of coke."
+          },
+          {
+            "review_stars": 1.0,
+            "review_date": "2019-11-22 23:01:33",
+            "review_text": "I would give zero stars if it would be possible .. very unfriendlypeople  !!!it was not pleasant at all to be there !!everywhere else subway is great but unfortunately here.... will never eat again! Dirty place! Dirty tables ..dirty floors with Fett spots!! Was asking for napkins never got some and after we ordered food personal just disappeared and was nobody to ask!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P023",
+    "question": "What is the proposed claim about Noemi Pizza Romana's outdoor seating?",
+    "answer": "Noemi Pizza Romana offers outdoor seating.",
+    "evidence": [
+      {
+        "name": "Noemi Pizza Romana",
+        "address": "3534 State St",
+        "city": "Santa Barbara",
+        "state": "CA",
+        "categories": "Restaurants, Pizza",
+        "hours": {
+          "Tuesday": "16:0-20:0",
+          "Wednesday": "16:0-20:0",
+          "Thursday": "16:0-20:0",
+          "Friday": "16:0-21:0",
+          "Saturday": "12:0-21:0",
+          "Sunday": "12:0-20:0"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": false,
+            "validated": false,
+            "lot": true,
+            "valet": false
+          },
+          "RestaurantsReservations": true,
+          "OutdoorSeating": true,
+          "WiFi": "free",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": null,
+          "Music": null,
+          "Ambience": null
+        },
+        "business_stars": 4.5,
+        "review_info": [
+          {
+            "review_stars": 5.0,
+            "review_date": "2020-12-14 02:24:05",
+            "review_text": "By far the best pizza in town! Great toppings, amazing pizza crust and a super helpful staff, what else can you ask for? Their calzone is simply the best, you have to try it at least once! This place is a must, ample parking convenient hours. Try it and you'll be hooked."
+          },
+          {
+            "review_stars": 1.0,
+            "review_date": "2020-12-12 16:59:29",
+            "review_text": "There are two things that really bum me out: places that make bad burritos, and places that make bad pizza. Unfortunately, this was the worst \"pizza\" I've ever had. \nPizza is one of those foods that should almost always give you joy, whether it's a $3 frozen pizza from the grocery store or a late night slice at a hole in the wall. \nBut this pizza (and it was the \"soppressata\" supposedly one of the most popular) gave us no joy.\n\nThis isn't even \"thick crust\". This is just bad bread with mediocre use of toppings. \n\nUnsuccessful flavor combination.\nHeavy and filling (in a bad way).\n\nI will never make that mistake again.\nI just don't understand.. if you open a pizza place, don't you have a passion for pizza? How does one mess that up so badly?"
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2020-12-07 05:49:00",
+            "review_text": "Never had Roman style pizza before and i am thoroughly impressed!!! The crust was incredible, and the ratio of toppings to bread was perfect. The toppings also matched so so well\nDifferent pizzas we tried :\n- Bbq chicken : Wow. I'm a huge fan of bbq anything, but with this specific type of dough it was even more amazing. There were some parts that were too heavy with the bbq, but overall i was blown away \n - Mushroom : Really yummy! The umami flavor from the mushroom really came through\n- Potato : Never had potato pizza before, and i will continue to get it from now on. It was so delicious, and the addition of goat cheese was heavenly. The potatoes were cooked to perfection and just *chefs kiss* \n\nWill definitely be back ! I want to try all the other combinations offered !"
+          }
+        ]
+      },
+      {
+        "name": "Finch & Fork",
+        "address": "31 W Carrillo St",
+        "city": "Santa Barbara",
+        "state": "CA",
+        "categories": "Breakfast & Brunch, American (New), Restaurants, American (Traditional), Nightlife, Bars",
+        "hours": {
+          "Monday": "17:30-23:0",
+          "Tuesday": "17:0-21:0",
+          "Wednesday": "17:0-21:0",
+          "Thursday": "17:0-21:0",
+          "Friday": "17:0-21:0",
+          "Saturday": "17:0-21:0",
+          "Sunday": "9:0-14:0"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": true,
+            "street": true,
+            "validated": true,
+            "lot": false,
+            "valet": true
+          },
+          "RestaurantsReservations": true,
+          "OutdoorSeating": false,
+          "WiFi": "free",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": false,
+          "Ambience": {
+            "romantic": false,
+            "intimate": false,
+            "classy": true,
+            "hipster": false,
+            "divey": false,
+            "touristy": false,
+            "trendy": false,
+            "upscale": false,
+            "casual": false
+          }
+        },
+        "business_stars": 4.0,
+        "review_info": [
+          {
+            "review_stars": 5.0,
+            "review_date": "2022-01-09 19:18:59",
+            "review_text": "What a great brunch. A couple days ago my wife randomly decided she'd book a hotel in Santa Barbara for the weekend. She said she had already found a good spot for brunch Sunday morning. Usually I plan all the trips so she had a lot of pressure not to disappoint. And... she did not. Moral of the story: here we are now, just enjoyed a delicious breakfast burrito (her) and steak/eggs/frites (me). Most importantly the \"mimosa madness\" was served just the way I like it, just a splash of juice. This may have influenced this review :)\nOur server Jamie was awesome and very hospitable. 5 stars for food, ambiance, and service. We'll be back some day."
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2021-12-24 05:45:27",
+            "review_text": "main downside is that the food was overpriced. taste and quality of the food was great and service was also good. ambiance is nice, the restaurant is located in a hotel lobby."
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2021-12-21 03:21:40",
+            "review_text": "The best bottomless brunch! $14 for the first mimosa, and $1 for every mimosa after that. \n\nWe came on a Sunday for brunch and we didn't have to wait which was nice. The restaurant is inside a VERY nice hotel, and I was shocked at how cheap the menu is, given how nice the ambiance is. \n\nOur server Matthew was great. We were in SB for the day and he was giving us tips on what to do & where to go. He was very outgoing & kind, and the service was fast and on point. \n\nThe food was good as well, I got the eggs benedict and it was filling & delicious. The mimosas were BOMB and so cheap... we paid only $16 each for bottomless! They also have different flavors: orange, grapefruit, and poinsettia/cranberry which were all v tasty. \n\nDEFINITELY recommend this place to anyone looking for a good bottomless brunch!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P025",
+    "question": "What is the proposed claim about 101 Deli's outdoor seating?",
+    "answer": "101 Deli does not offer outdoor seating.",
+    "evidence": [
+      {
+        "name": "101 Deli",
+        "address": "130 N Calle Cesar Chavez",
+        "city": "Santa Barbara",
+        "state": "CA",
+        "categories": "Delis, Restaurants",
+        "hours": null,
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": null,
+            "validated": false,
+            "lot": false,
+            "valet": false
+          },
+          "RestaurantsReservations": false,
+          "OutdoorSeating": true,
+          "WiFi": "no",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": false,
+          "Music": null,
+          "Ambience": {
+            "romantic": false,
+            "intimate": false,
+            "classy": false,
+            "hipster": false,
+            "divey": false,
+            "touristy": false,
+            "trendy": false,
+            "upscale": false,
+            "casual": false
+          }
+        },
+        "business_stars": 4.5,
+        "review_info": [
+          {
+            "review_stars": 2.0,
+            "review_date": "2022-01-18 21:13:29",
+            "review_text": "Everything is average at best. No taste to meat. Bread was possibly older than a day in the way it tasted. They were very nice but it was not as good as a Subway ot any chain."
+          },
+          {
+            "review_stars": 3.0,
+            "review_date": "2022-01-07 02:57:32",
+            "review_text": "This place is a small deli and they sell sandwiches and sushi. I ordered a tri-tip sandwich from here. The sandwich came with a half-foot French bread with red onions, tomatoes, lettuce, and tri-tip with mayo. It was mostly bread and there was barely anything in the sandwich. Overall, it tasted okay and the service is quick."
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2021-09-15 20:50:43",
+            "review_text": "Just randomly saw this place on Yelp today and had to go try it as I'm Asian so I'm always on the lookout for new Asian places to try because I need my Asian food fix from time to time -- it's a special diet I have :P\n\nI was a little skeptical based on their seemingly random array of food selections but I went for it anyways despite my husband saying he wasn't impressed with a sandwich he got there once.\n\nTo my delight, this place was totally awesome! It's a cute little deli in an industrial area so they get a lot of foot traffic during lunchtime from all the workers nearby. There's indoor and outdoor seating and the cute Asian couple that owns it are so nice and sweet. \n\nI got the lunch combo with chicken teriyaki and California roll -- it comes with miso soup, rice, salad and 2 egg rolls. The miso soup was authentic and delicious, the teriyaki chicken was sweet/savory and grilled to perfection with bits of charred ends, the egg rolls were hot and crispy, the California roll was fresh and moist, and the salad was tossed with a tasty sesame ginger dressing. In terms of flavor, it's honestly on par with a lot of real Japanese restaurant bento lunches. \n\nIt was also a lot of food for under $15! I couldn't finish it all so I'll also have leftovers to eat for dinner tonight. I have yet to try the other menu items but I'll be sure to come back again soon!"
+          }
+        ]
+      },
+      {
+        "name": "Chilangos",
+        "address": "503 State St",
+        "city": "Santa Barbara",
+        "state": "CA",
+        "categories": "Restaurants, Mexican",
+        "hours": null,
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": false,
+            "validated": false,
+            "lot": false,
+            "valet": false
+          },
+          "RestaurantsReservations": null,
+          "OutdoorSeating": false,
+          "WiFi": null,
+          "RestaurantsTakeOut": null,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": null
+        },
+        "business_stars": 3.5,
+        "review_info": [
+          {
+            "review_stars": 4.0,
+            "review_date": "2010-04-21 06:15:09",
+            "review_text": "This business is CLOSED, as of 18 April.\n\nQuelle bummer. I liked their sweet potato fries and the Telegraph beer on tap.\n\nA fish and chip shop is slated to open in its place."
+          },
+          {
+            "review_stars": 3.0,
+            "review_date": "2010-04-21 06:03:03",
+            "review_text": "Late nite spot that still allows you to keep it somewhat healthy. Very tasty stuff. Great Spanish Tapas in the evening and killer late night eats when the bars close. The great thing is it rarely has a line too because every college kid is lining up outside Fat Burger or Uncle Rocco's. Fun spot. Mole sauce is pretty killer."
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2010-01-07 00:10:04",
+            "review_text": "**Please see reviews under \"Chilango's Mexican Restaurant.\"**\n\nThere are a variety of reviews there.  I have been going to Chilango's for the past 7 years and it has always has fresh tasty food each time I have gone.  I have never been let down.  The chicken Axiote, chicken in cream sauce, and mole are all must tries!  Mmmm...yum!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P027",
+    "question": "What is the proposed claim about 101 Deli's outdoor seating?",
+    "answer": "101 Deli offers outdoor seating.",
+    "evidence": [
+      {
+        "name": "101 Deli",
+        "address": "130 N Calle Cesar Chavez",
+        "city": "Santa Barbara",
+        "state": "CA",
+        "categories": "Delis, Restaurants",
+        "hours": null,
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": null,
+            "validated": false,
+            "lot": false,
+            "valet": false
+          },
+          "RestaurantsReservations": false,
+          "OutdoorSeating": true,
+          "WiFi": "no",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": false,
+          "Music": null,
+          "Ambience": {
+            "romantic": false,
+            "intimate": false,
+            "classy": false,
+            "hipster": false,
+            "divey": false,
+            "touristy": false,
+            "trendy": false,
+            "upscale": false,
+            "casual": false
+          }
+        },
+        "business_stars": 4.5,
+        "review_info": [
+          {
+            "review_stars": 2.0,
+            "review_date": "2022-01-18 21:13:29",
+            "review_text": "Everything is average at best. No taste to meat. Bread was possibly older than a day in the way it tasted. They were very nice but it was not as good as a Subway ot any chain."
+          },
+          {
+            "review_stars": 3.0,
+            "review_date": "2022-01-07 02:57:32",
+            "review_text": "This place is a small deli and they sell sandwiches and sushi. I ordered a tri-tip sandwich from here. The sandwich came with a half-foot French bread with red onions, tomatoes, lettuce, and tri-tip with mayo. It was mostly bread and there was barely anything in the sandwich. Overall, it tasted okay and the service is quick."
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2021-09-15 20:50:43",
+            "review_text": "Just randomly saw this place on Yelp today and had to go try it as I'm Asian so I'm always on the lookout for new Asian places to try because I need my Asian food fix from time to time -- it's a special diet I have :P\n\nI was a little skeptical based on their seemingly random array of food selections but I went for it anyways despite my husband saying he wasn't impressed with a sandwich he got there once.\n\nTo my delight, this place was totally awesome! It's a cute little deli in an industrial area so they get a lot of foot traffic during lunchtime from all the workers nearby. There's indoor and outdoor seating and the cute Asian couple that owns it are so nice and sweet. \n\nI got the lunch combo with chicken teriyaki and California roll -- it comes with miso soup, rice, salad and 2 egg rolls. The miso soup was authentic and delicious, the teriyaki chicken was sweet/savory and grilled to perfection with bits of charred ends, the egg rolls were hot and crispy, the California roll was fresh and moist, and the salad was tossed with a tasty sesame ginger dressing. In terms of flavor, it's honestly on par with a lot of real Japanese restaurant bento lunches. \n\nIt was also a lot of food for under $15! I couldn't finish it all so I'll also have leftovers to eat for dinner tonight. I have yet to try the other menu items but I'll be sure to come back again soon!"
+          }
+        ]
+      },
+      {
+        "name": "Chilangos",
+        "address": "503 State St",
+        "city": "Santa Barbara",
+        "state": "CA",
+        "categories": "Restaurants, Mexican",
+        "hours": null,
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": false,
+            "validated": false,
+            "lot": false,
+            "valet": false
+          },
+          "RestaurantsReservations": null,
+          "OutdoorSeating": false,
+          "WiFi": null,
+          "RestaurantsTakeOut": null,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": null
+        },
+        "business_stars": 3.5,
+        "review_info": [
+          {
+            "review_stars": 4.0,
+            "review_date": "2010-04-21 06:15:09",
+            "review_text": "This business is CLOSED, as of 18 April.\n\nQuelle bummer. I liked their sweet potato fries and the Telegraph beer on tap.\n\nA fish and chip shop is slated to open in its place."
+          },
+          {
+            "review_stars": 3.0,
+            "review_date": "2010-04-21 06:03:03",
+            "review_text": "Late nite spot that still allows you to keep it somewhat healthy. Very tasty stuff. Great Spanish Tapas in the evening and killer late night eats when the bars close. The great thing is it rarely has a line too because every college kid is lining up outside Fat Burger or Uncle Rocco's. Fun spot. Mole sauce is pretty killer."
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2010-01-07 00:10:04",
+            "review_text": "**Please see reviews under \"Chilango's Mexican Restaurant.\"**\n\nThere are a variety of reviews there.  I have been going to Chilango's for the past 7 years and it has always has fresh tasty food each time I have gone.  I have never been let down.  The chicken Axiote, chicken in cream sauce, and mole are all must tries!  Mmmm...yum!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P034",
+    "question": "What is the proposed claim about iGrill Korean BBQ's outdoor seating?",
+    "answer": "iGrill Korean BBQ does not offer outdoor seating.",
+    "evidence": [
+      {
+        "name": "iGrill Korean BBQ",
+        "address": "3132 State St",
+        "city": "Santa Barbara",
+        "state": "CA",
+        "categories": "Barbeque, Restaurants, Korean, Food",
+        "hours": {
+          "Tuesday": "17:0-22:0",
+          "Wednesday": "17:0-22:0",
+          "Thursday": "17:0-22:0",
+          "Friday": "17:0-22:30",
+          "Saturday": "17:0-22:30",
+          "Sunday": "17:0-22:0"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": true,
+            "validated": false,
+            "lot": false,
+            "valet": false
+          },
+          "RestaurantsReservations": true,
+          "OutdoorSeating": false,
+          "WiFi": "free",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": {
+            "romantic": false,
+            "intimate": false,
+            "classy": false,
+            "hipster": true,
+            "divey": false,
+            "touristy": false,
+            "trendy": false,
+            "upscale": false,
+            "casual": false
+          }
+        },
+        "business_stars": 3.5,
+        "review_info": [
+          {
+            "review_stars": 5.0,
+            "review_date": "2015-11-25 04:47:01",
+            "review_text": "Now the new Kimchi!!!! The food is amazing and fresh! Everything is made from scratch, the best Korean bbq I have ever had!"
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2015-10-27 02:27:28",
+            "review_text": "Now the new Kimchi!!!! The food is amazing and fresh! Everything is made from scratch, the best Korean bbq I have ever had!"
+          },
+          {
+            "review_stars": 4.0,
+            "review_date": "2015-09-27 05:35:43",
+            "review_text": "We went here tonight and I was a little cautious because of other reviews, yet this place was great. The food was great and the staff was wonderful. We got the combo for 2 and it was SO MUCH FOOD! My only warning would be to come hungry!\n\nWe will certainly be back!"
+          }
+        ]
+      },
+      {
+        "name": "The Daily Grind",
+        "address": "2912 De La Vina St",
+        "city": "Santa Barbara",
+        "state": "CA",
+        "categories": "Restaurants, Sandwiches, Breakfast & Brunch, Coffee & Tea, Food, Juice Bars & Smoothies",
+        "hours": {
+          "Monday": "6:0-14:0",
+          "Tuesday": "6:0-14:0",
+          "Wednesday": "6:0-14:0",
+          "Thursday": "6:0-14:0",
+          "Friday": "6:0-14:0",
+          "Saturday": "6:0-14:0",
+          "Sunday": "6:0-14:0"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": true,
+            "validated": false,
+            "lot": true,
+            "valet": false
+          },
+          "RestaurantsReservations": false,
+          "OutdoorSeating": true,
+          "WiFi": "free",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": {
+            "romantic": false,
+            "intimate": false,
+            "classy": false,
+            "hipster": false,
+            "divey": false,
+            "touristy": false,
+            "trendy": false,
+            "upscale": false,
+            "casual": true
+          }
+        },
+        "business_stars": 3.5,
+        "review_info": [
+          {
+            "review_stars": 3.0,
+            "review_date": "2022-01-18 17:28:38",
+            "review_text": "I really love the daily grind and would give it 5 stars for their coffee and bagels and pastries... The one time I got a salad though there was a bug in it. A green beetle looking bug with little legs curled up, it blended in and I may have even eaten a bug or two who knows."
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2021-11-15 16:59:14",
+            "review_text": "The coffee is strong and tasteful. The owner is really friendly and funny and it is always a pleasant surprise when I see him working the cash register. Thank you for the burrito, hasta luego!"
+          },
+          {
+            "review_stars": 1.0,
+            "review_date": "2021-11-06 19:40:43",
+            "review_text": "They gave my burritos away. Then said they couldn't make them or do anything to fix the problem they created. F**k them and their shit service (I'm talking about the brunette lady, you know the one who sucks the life out of you because she hates her job). Go to Litos for good service and amazing burritos"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P035",
+    "question": "What is the proposed claim about Noemi Pizza Romana's outdoor seating?",
+    "answer": "Noemi Pizza Romana does not offer outdoor seating.",
+    "evidence": [
+      {
+        "name": "Noemi Pizza Romana",
+        "address": "3534 State St",
+        "city": "Santa Barbara",
+        "state": "CA",
+        "categories": "Restaurants, Pizza",
+        "hours": {
+          "Tuesday": "16:0-20:0",
+          "Wednesday": "16:0-20:0",
+          "Thursday": "16:0-20:0",
+          "Friday": "16:0-21:0",
+          "Saturday": "12:0-21:0",
+          "Sunday": "12:0-20:0"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": false,
+            "validated": false,
+            "lot": true,
+            "valet": false
+          },
+          "RestaurantsReservations": true,
+          "OutdoorSeating": true,
+          "WiFi": "free",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": null,
+          "Music": null,
+          "Ambience": null
+        },
+        "business_stars": 4.5,
+        "review_info": [
+          {
+            "review_stars": 5.0,
+            "review_date": "2020-12-14 02:24:05",
+            "review_text": "By far the best pizza in town! Great toppings, amazing pizza crust and a super helpful staff, what else can you ask for? Their calzone is simply the best, you have to try it at least once! This place is a must, ample parking convenient hours. Try it and you'll be hooked."
+          },
+          {
+            "review_stars": 1.0,
+            "review_date": "2020-12-12 16:59:29",
+            "review_text": "There are two things that really bum me out: places that make bad burritos, and places that make bad pizza. Unfortunately, this was the worst \"pizza\" I've ever had. \nPizza is one of those foods that should almost always give you joy, whether it's a $3 frozen pizza from the grocery store or a late night slice at a hole in the wall. \nBut this pizza (and it was the \"soppressata\" supposedly one of the most popular) gave us no joy.\n\nThis isn't even \"thick crust\". This is just bad bread with mediocre use of toppings. \n\nUnsuccessful flavor combination.\nHeavy and filling (in a bad way).\n\nI will never make that mistake again.\nI just don't understand.. if you open a pizza place, don't you have a passion for pizza? How does one mess that up so badly?"
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2020-12-07 05:49:00",
+            "review_text": "Never had Roman style pizza before and i am thoroughly impressed!!! The crust was incredible, and the ratio of toppings to bread was perfect. The toppings also matched so so well\nDifferent pizzas we tried :\n- Bbq chicken : Wow. I'm a huge fan of bbq anything, but with this specific type of dough it was even more amazing. There were some parts that were too heavy with the bbq, but overall i was blown away \n - Mushroom : Really yummy! The umami flavor from the mushroom really came through\n- Potato : Never had potato pizza before, and i will continue to get it from now on. It was so delicious, and the addition of goat cheese was heavenly. The potatoes were cooked to perfection and just *chefs kiss* \n\nWill definitely be back ! I want to try all the other combinations offered !"
+          }
+        ]
+      },
+      {
+        "name": "Finch & Fork",
+        "address": "31 W Carrillo St",
+        "city": "Santa Barbara",
+        "state": "CA",
+        "categories": "Breakfast & Brunch, American (New), Restaurants, American (Traditional), Nightlife, Bars",
+        "hours": {
+          "Monday": "17:30-23:0",
+          "Tuesday": "17:0-21:0",
+          "Wednesday": "17:0-21:0",
+          "Thursday": "17:0-21:0",
+          "Friday": "17:0-21:0",
+          "Saturday": "17:0-21:0",
+          "Sunday": "9:0-14:0"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": true,
+            "street": true,
+            "validated": true,
+            "lot": false,
+            "valet": true
+          },
+          "RestaurantsReservations": true,
+          "OutdoorSeating": false,
+          "WiFi": "free",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": false,
+          "Ambience": {
+            "romantic": false,
+            "intimate": false,
+            "classy": true,
+            "hipster": false,
+            "divey": false,
+            "touristy": false,
+            "trendy": false,
+            "upscale": false,
+            "casual": false
+          }
+        },
+        "business_stars": 4.0,
+        "review_info": [
+          {
+            "review_stars": 5.0,
+            "review_date": "2022-01-09 19:18:59",
+            "review_text": "What a great brunch. A couple days ago my wife randomly decided she'd book a hotel in Santa Barbara for the weekend. She said she had already found a good spot for brunch Sunday morning. Usually I plan all the trips so she had a lot of pressure not to disappoint. And... she did not. Moral of the story: here we are now, just enjoyed a delicious breakfast burrito (her) and steak/eggs/frites (me). Most importantly the \"mimosa madness\" was served just the way I like it, just a splash of juice. This may have influenced this review :)\nOur server Jamie was awesome and very hospitable. 5 stars for food, ambiance, and service. We'll be back some day."
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2021-12-24 05:45:27",
+            "review_text": "main downside is that the food was overpriced. taste and quality of the food was great and service was also good. ambiance is nice, the restaurant is located in a hotel lobby."
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2021-12-21 03:21:40",
+            "review_text": "The best bottomless brunch! $14 for the first mimosa, and $1 for every mimosa after that. \n\nWe came on a Sunday for brunch and we didn't have to wait which was nice. The restaurant is inside a VERY nice hotel, and I was shocked at how cheap the menu is, given how nice the ambiance is. \n\nOur server Matthew was great. We were in SB for the day and he was giving us tips on what to do & where to go. He was very outgoing & kind, and the service was fast and on point. \n\nThe food was good as well, I got the eggs benedict and it was filling & delicious. The mimosas were BOMB and so cheap... we paid only $16 each for bottomless! They also have different flavors: orange, grapefruit, and poinsettia/cranberry which were all v tasty. \n\nDEFINITELY recommend this place to anyone looking for a good bottomless brunch!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P041",
+    "question": "What is the proposed claim about Jeannine's American Bakery Restaurant's outdoor seating?",
+    "answer": "Jeannine's American Bakery Restaurant does not offer outdoor seating.",
+    "evidence": [
+      {
+        "name": "Itsuki Restaurant",
+        "address": "4020 Calle Real",
+        "city": "Santa Barbara",
+        "state": "CA",
+        "categories": "Japanese, Restaurants",
+        "hours": {
+          "Monday": "17:30-21:30",
+          "Tuesday": "17:30-21:30",
+          "Wednesday": "17:30-21:30",
+          "Thursday": "17:30-21:30",
+          "Friday": "17:30-21:30",
+          "Saturday": "17:30-21:30"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": false,
+            "validated": false,
+            "lot": true,
+            "valet": false
+          },
+          "RestaurantsReservations": true,
+          "OutdoorSeating": false,
+          "WiFi": "no",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": {
+            "romantic": false,
+            "intimate": false,
+            "touristy": false,
+            "hipster": false,
+            "divey": false,
+            "classy": false,
+            "trendy": false,
+            "upscale": false,
+            "casual": true
+          }
+        },
+        "business_stars": 4.0,
+        "review_info": [
+          {
+            "review_stars": 2.0,
+            "review_date": "2015-05-25 20:54:35",
+            "review_text": "Absolutely disappointing. As a matter of fact, this experience was so disappointing it caused me to take time out of my very busy life to write my first review ever. \n\nI'm someone who is happy when there is quantity. So I spend $60 here thinking that should do a good job filling me up (I order the 25$ sashimi bowl and 2 rolls) and I did not get filled up. The sashimi itself disappointed me as well due to the low quantity of cuts compared to kyoto's 25$ bowl. In addition, the fish itself I thought was less fresh. The 2 rolls were also small in comparison to Kyoto's. I'm never coming here again. Man I could have gotten 10 chipotle burrito's with those $60...."
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2013-04-23 19:18:42",
+            "review_text": "This is the best sushi in Santa Barbara, aside from maybe Arigato, which is absolutely not worth the money. Go, go, go!"
+          },
+          {
+            "review_stars": 3.0,
+            "review_date": "2013-01-09 23:59:06",
+            "review_text": "The restaurant has located to the Camino Real Marketplace area (actually, more like near Pacific Oaks) in Goleta, where Baja Fresh used to be. The ambiance is *totally* different. It's become a big business. They're still getting the hang of how to serve so many people, and seem always to be apologizing for slow service, when it's actually about the same as other places. \n\nThe food was not great the first few times I went, but the last time...yum...they were back on their game. It's worth a try!"
+          }
+        ]
+      },
+      {
+        "name": "Jeannine's American Bakery Restaurant",
+        "address": "3607 State St",
+        "city": "Santa Barbara",
+        "state": "CA",
+        "categories": "Food, Breakfast & Brunch, Bakeries, Restaurants, Coffee & Tea",
+        "hours": {
+          "Monday": "0:0-0:0",
+          "Wednesday": "7:30-13:30",
+          "Thursday": "7:30-13:30",
+          "Friday": "7:30-13:30",
+          "Saturday": "7:30-13:30",
+          "Sunday": "7:30-13:30"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": true,
+            "validated": false,
+            "lot": true,
+            "valet": false
+          },
+          "RestaurantsReservations": false,
+          "OutdoorSeating": true,
+          "WiFi": "free",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": {
+            "touristy": false,
+            "hipster": false,
+            "romantic": false,
+            "divey": false,
+            "intimate": false,
+            "trendy": false,
+            "upscale": false,
+            "classy": true,
+            "casual": true
+          }
+        },
+        "business_stars": 4.0,
+        "review_info": [
+          {
+            "review_stars": 5.0,
+            "review_date": "2022-01-17 18:21:51",
+            "review_text": "Amazing! Delicious! Can't say enough. From food to atmosphere to service. Just perfect. Right way to end a holiday weekend."
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2022-01-12 23:49:00",
+            "review_text": "A Santa Barbara staple! I used to go to the downtown location, but after that one closed, I haven't been to Jeannine's since. Man, have I missed it!\n\nYou order at the counter and then find a table either indoors or outdoors. The space isn't too big, so if you're with a large group, it may be difficult to find seating. Staff was super friendly.\n\nIf you're a sweet brunch person, the banana Kahlua French toast is a MUST! The challah bread is fluffy and not too eggy as some french toasts can be, and the caramelized, Kahlua glazed bananas on top are sweet goodness. The Norwegian Benedict was nice and light with the smoked salmon, tomatoes, and cucumbers. The breakfast burrito was too heavy for me though. I loved the grilled tortilla, but the fillings alone were quite mushy. The crispy home fries on the side and salsa were much needed to add a bit of crunch and to cut the richness of the cheesy eggs and bacon. Nonetheless, Jeannine's honestly has a special place in my heart, and it's because of that banana Kahlua French toast!"
+          },
+          {
+            "review_stars": 4.0,
+            "review_date": "2022-01-12 05:15:32",
+            "review_text": "Jeannine's is a nice breakfast and brunch spot across from the wharf with ocean views. I ordered a simple two egg breakfast with toast and fresh squeezed orange juice.  I placed a to go order and enjoyed my breakfast in the sand! \n\nThe staff were very welcoming and quickly took my order. While I waited, I noticed how cute and quaint this place is. I was quickly served and left to the beach to enjoy. I would say my breakfast was about 3.5 and the juice and service was a 5! My eggs and potatoes were meh and sourdough was good. I think next time I will try a pastry (that seems to be the thing to get at Jeannine's)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P045",
+    "question": "What is the proposed claim about Blaze Pizza's outdoor seating?",
+    "answer": "Blaze Pizza offers outdoor seating.",
+    "evidence": [
+      {
+        "name": "Blaze Pizza",
+        "address": "6546 Pardall Rd",
+        "city": "Goleta",
+        "state": "CA",
+        "categories": "Pizza, Gluten-Free, Salad, Restaurants, Fast Food",
+        "hours": {
+          "Monday": "11:0-20:0",
+          "Tuesday": "11:0-20:0",
+          "Wednesday": "11:0-20:0",
+          "Thursday": "11:0-20:0",
+          "Friday": "11:0-21:0",
+          "Saturday": "11:0-21:0",
+          "Sunday": "11:0-20:0"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": true,
+            "validated": false,
+            "lot": false,
+            "valet": false
+          },
+          "RestaurantsReservations": false,
+          "OutdoorSeating": true,
+          "WiFi": "no",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": {
+            "romantic": false,
+            "intimate": false,
+            "classy": false,
+            "hipster": false,
+            "divey": false,
+            "touristy": false,
+            "trendy": false,
+            "upscale": false,
+            "casual": true
+          }
+        },
+        "business_stars": 3.5,
+        "review_info": [
+          {
+            "review_stars": 3.0,
+            "review_date": "2020-09-21 05:24:25",
+            "review_text": "Their pizzas are quite nice. Unlimited toppings for a personal size pizza is a model I personally love, especially since their pizzas are priced reasonably at just under $10. While Blaze is inferior to Pieology, it offers a nice alternative that is closer to campus for UCSB students. In terms of taste, Pieology is slightly better with their dough in that they brush it with a layer of oil before hand so the crust turns out more tasty and less dry. However, Blaze Pizza still taste great overall, especially if you take the time to build your own to your liking. Their Lemonade is also very nicely flavored. \n\nOne issue I have with the store is that the floor is incredibly sticky during the time I went, which raises concerns about cleanliness."
+          },
+          {
+            "review_stars": 1.0,
+            "review_date": "2020-07-14 03:38:54",
+            "review_text": "I just want to warn everyone that NO ONE in Blaze was wearing gloves and one person who came in from the back kept putting their mask on and off near the food. \n\nI used to come here all the time during the school year, but today, I just had such a terrible experience. The man making our pizza made a snarky remark when I asked him for a onions and was quite hostile when I was confused about placing the card in the container instead of handing it to him during the transaction. \n\nBlaze needs to get their act together or they can easily get shut down due to these conditions and the behavior their employees have towards their customers."
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2020-04-26 02:27:12",
+            "review_text": "Very grateful for blaze pizza to be open during this time. The workers wore their mask during work, and every time they made a new pizza, they wore a different glove to ensure there is no contamination. I felt very welcomed and comfortable here and the portions they give for the pizza toppings were very generous. Overall, thankful and would come back!"
+          }
+        ]
+      },
+      {
+        "name": "Ming Dynasty Restaurant",
+        "address": "290 Storke Rd, Ste G",
+        "city": "Goleta",
+        "state": "CA",
+        "categories": "Restaurants, Mongolian, Chinese",
+        "hours": {
+          "Monday": "11:0-21:30",
+          "Tuesday": "11:0-21:30",
+          "Thursday": "11:0-21:30",
+          "Friday": "11:0-22:0",
+          "Saturday": "11:30-22:0",
+          "Sunday": "11:30-21:30"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": true,
+            "street": false,
+            "validated": true,
+            "lot": true,
+            "valet": false
+          },
+          "RestaurantsReservations": true,
+          "OutdoorSeating": false,
+          "WiFi": "no",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": {
+            "romantic": false,
+            "intimate": false,
+            "touristy": false,
+            "hipster": false,
+            "divey": false,
+            "classy": false,
+            "trendy": false,
+            "upscale": false,
+            "casual": true
+          }
+        },
+        "business_stars": 3.0,
+        "review_info": [
+          {
+            "review_stars": 1.0,
+            "review_date": "2019-09-24 04:12:09",
+            "review_text": "Been here a few times because there are really not that many Chinese foods in town. The food overall was on the salty side, but not as bad as the mandarin palace on la cumbre. The food was also pretty oily but okay for once in a while. Watch out for old waitress trying to persuade you into ordering expensive dish. We got tricked one time and ended up ordering roasted duck but we just wanted a bowl of noodles in the first place. Never going back again!"
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2019-08-31 21:47:01",
+            "review_text": "Best Chinese food and buffet in town. A wide variety of choices, all very tasty. Good service. To be concise, an eating experience I've yet to have anywhere else They will be missed."
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2019-08-27 02:38:00",
+            "review_text": "Just had dinner here with some friends and family. The service was great. The food was fantastic. I had the buffet and I had many choices. Very sad this place is closing soon. Would have loved to have many more good times here. You will be missed."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P046",
+    "question": "What is the proposed claim about Subway's outdoor seating?",
+    "answer": "Subway offers outdoor seating.",
+    "evidence": [
+      {
+        "name": "Rusty's Pizza Parlor",
+        "address": "232 W Carrillo St",
+        "city": "Santa Barbara",
+        "state": "CA",
+        "categories": "Restaurants, Pizza, Salad, Chicken Wings",
+        "hours": {
+          "Monday": "0:0-0:0",
+          "Tuesday": "11:0-20:0",
+          "Wednesday": "11:0-0:0",
+          "Thursday": "11:0-0:0",
+          "Friday": "11:0-0:0",
+          "Saturday": "11:0-0:0",
+          "Sunday": "11:0-0:0"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": true,
+            "validated": false,
+            "lot": true,
+            "valet": false
+          },
+          "RestaurantsReservations": true,
+          "OutdoorSeating": false,
+          "WiFi": "no",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": {
+            "divey": false,
+            "hipster": false,
+            "casual": true,
+            "touristy": false,
+            "trendy": false,
+            "intimate": false,
+            "romantic": false,
+            "classy": false,
+            "upscale": false
+          }
+        },
+        "business_stars": 3.0,
+        "review_info": [
+          {
+            "review_stars": 1.0,
+            "review_date": "2022-01-04 01:12:57",
+            "review_text": "The night of the issue with my pizza, I went to their website and left a description of what happened. As of today, I have not had a response via email or phone. \n\nThat certainly sums it all up, unfortunately."
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2021-12-31 02:04:39",
+            "review_text": "Rustys is great for family and quick family dinners. A little salty so you will be up all night but the pizza is definitely worth it!"
+          },
+          {
+            "review_stars": 1.0,
+            "review_date": "2021-12-27 23:44:13",
+            "review_text": "So, I placed an order last night with Rusty's off of Carrillo for delivery, as I had many times over the last decades (SB local). I was VERY specific in my delivery details, as my house is behind the main house on the property. I am unit A. About an hour later, my neighbor knocked on my door and was holding my pizza. He told me that he found it on his back porch. I was stunned, but, thankful that he found it. \n\nI took the pizza inside and when I opened the box, the pizza was cold (no surprise) and there was a piece missing. Yep, somebody had eaten a piece of it. I know it wasn't my neighbor, which means it was likely the driver (?), or maybe it was done at the pizza joint and he didn't check the box?? Either way, I was completely disgusted. We are in the middle of a pandemic and somebody touched/ate my food.  UGH. \n\nI called and spoke with a supervisor (Jonathan) and told him the story and told him that the pizza was on my front porch, as I refused to eat it and refused to order a replacement (I just didn't trust them not to mess with my food.) The driver came back and grabbed the pizza and I am supposed to be getting a refund. We'll see if that really happens. \n\nI will not order food from them again, which makes me sad. I have a 40+ year history of patronage at Rustys, but, this is not okay. Too bad."
+          }
+        ]
+      },
+      {
+        "name": "Subway",
+        "address": "888 Embarcadero Del Norte, Ste C",
+        "city": "Isla Vista",
+        "state": "CA",
+        "categories": "Restaurants, Sandwiches, Fast Food",
+        "hours": {
+          "Monday": "7:0-22:0",
+          "Tuesday": "7:0-22:0",
+          "Wednesday": "7:0-22:0",
+          "Thursday": "7:0-22:0",
+          "Friday": "7:0-22:0",
+          "Saturday": "8:0-22:0",
+          "Sunday": "8:0-22:0"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": false,
+            "validated": false,
+            "lot": false,
+            "valet": false
+          },
+          "RestaurantsReservations": false,
+          "OutdoorSeating": true,
+          "WiFi": null,
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": {
+            "touristy": false,
+            "hipster": false,
+            "romantic": false,
+            "divey": false,
+            "intimate": false,
+            "trendy": false,
+            "upscale": false,
+            "classy": false,
+            "casual": false
+          }
+        },
+        "business_stars": 2.5,
+        "review_info": [
+          {
+            "review_stars": 2.0,
+            "review_date": "2020-11-12 20:59:16",
+            "review_text": "The girls were helpful and friendly \nBut 2 customers were not wearing mask\n11/12/20 12:45 pm\nWe were not happy there very not requesting\nA mask or no service in iv"
+          },
+          {
+            "review_stars": 1.0,
+            "review_date": "2020-09-01 21:22:37",
+            "review_text": "Reviewer: Ed F. from Central Valley, CA \nWe visit our UCSB son often and shop at the grocery store around the corner from this Subway. We stopped in for lunch one day and wanted to 1st wash up and use the rest room. It appeared that it was not occupied however we asked 1st. We were told (with no disrespect to the culture but with a difficult to understand accent) that it was \"out of order\" we sensed differently since we saw someone exit the room after obviously using the facility. What? An employee can use the restroom and exit while picking away but lie to us about it being out of order? Too late to simply walk out since my son had already ordered and paid but my wife and I obviously changed our minds about ordering after seeing this employee exiting the restroom while picking for whatever. At least he put on his pocketed pre used plastic gloves when he returned to prepare food."
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2020-06-03 20:24:39",
+            "review_text": "I have always had good service here and every once in a while they add a free cookie to a delivery meal. All-in-all an above average subway."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P047",
+    "question": "What is the proposed claim about iGrill Korean BBQ's outdoor seating?",
+    "answer": "iGrill Korean BBQ offers outdoor seating.",
+    "evidence": [
+      {
+        "name": "iGrill Korean BBQ",
+        "address": "3132 State St",
+        "city": "Santa Barbara",
+        "state": "CA",
+        "categories": "Barbeque, Restaurants, Korean, Food",
+        "hours": {
+          "Tuesday": "17:0-22:0",
+          "Wednesday": "17:0-22:0",
+          "Thursday": "17:0-22:0",
+          "Friday": "17:0-22:30",
+          "Saturday": "17:0-22:30",
+          "Sunday": "17:0-22:0"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": true,
+            "validated": false,
+            "lot": false,
+            "valet": false
+          },
+          "RestaurantsReservations": true,
+          "OutdoorSeating": false,
+          "WiFi": "free",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": {
+            "romantic": false,
+            "intimate": false,
+            "classy": false,
+            "hipster": true,
+            "divey": false,
+            "touristy": false,
+            "trendy": false,
+            "upscale": false,
+            "casual": false
+          }
+        },
+        "business_stars": 3.5,
+        "review_info": [
+          {
+            "review_stars": 5.0,
+            "review_date": "2015-11-25 04:47:01",
+            "review_text": "Now the new Kimchi!!!! The food is amazing and fresh! Everything is made from scratch, the best Korean bbq I have ever had!"
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2015-10-27 02:27:28",
+            "review_text": "Now the new Kimchi!!!! The food is amazing and fresh! Everything is made from scratch, the best Korean bbq I have ever had!"
+          },
+          {
+            "review_stars": 4.0,
+            "review_date": "2015-09-27 05:35:43",
+            "review_text": "We went here tonight and I was a little cautious because of other reviews, yet this place was great. The food was great and the staff was wonderful. We got the combo for 2 and it was SO MUCH FOOD! My only warning would be to come hungry!\n\nWe will certainly be back!"
+          }
+        ]
+      },
+      {
+        "name": "The Daily Grind",
+        "address": "2912 De La Vina St",
+        "city": "Santa Barbara",
+        "state": "CA",
+        "categories": "Restaurants, Sandwiches, Breakfast & Brunch, Coffee & Tea, Food, Juice Bars & Smoothies",
+        "hours": {
+          "Monday": "6:0-14:0",
+          "Tuesday": "6:0-14:0",
+          "Wednesday": "6:0-14:0",
+          "Thursday": "6:0-14:0",
+          "Friday": "6:0-14:0",
+          "Saturday": "6:0-14:0",
+          "Sunday": "6:0-14:0"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": true,
+            "validated": false,
+            "lot": true,
+            "valet": false
+          },
+          "RestaurantsReservations": false,
+          "OutdoorSeating": true,
+          "WiFi": "free",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": {
+            "romantic": false,
+            "intimate": false,
+            "classy": false,
+            "hipster": false,
+            "divey": false,
+            "touristy": false,
+            "trendy": false,
+            "upscale": false,
+            "casual": true
+          }
+        },
+        "business_stars": 3.5,
+        "review_info": [
+          {
+            "review_stars": 3.0,
+            "review_date": "2022-01-18 17:28:38",
+            "review_text": "I really love the daily grind and would give it 5 stars for their coffee and bagels and pastries... The one time I got a salad though there was a bug in it. A green beetle looking bug with little legs curled up, it blended in and I may have even eaten a bug or two who knows."
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2021-11-15 16:59:14",
+            "review_text": "The coffee is strong and tasteful. The owner is really friendly and funny and it is always a pleasant surprise when I see him working the cash register. Thank you for the burrito, hasta luego!"
+          },
+          {
+            "review_stars": 1.0,
+            "review_date": "2021-11-06 19:40:43",
+            "review_text": "They gave my burritos away. Then said they couldn't make them or do anything to fix the problem they created. F**k them and their shit service (I'm talking about the brunette lady, you know the one who sucks the life out of you because she hates her job). Go to Litos for good service and amazing burritos"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P048",
+    "question": "What is the proposed claim about Jeannine's American Bakery Restaurant's outdoor seating?",
+    "answer": "Jeannine's American Bakery Restaurant offers outdoor seating.",
+    "evidence": [
+      {
+        "name": "Itsuki Restaurant",
+        "address": "4020 Calle Real",
+        "city": "Santa Barbara",
+        "state": "CA",
+        "categories": "Japanese, Restaurants",
+        "hours": {
+          "Monday": "17:30-21:30",
+          "Tuesday": "17:30-21:30",
+          "Wednesday": "17:30-21:30",
+          "Thursday": "17:30-21:30",
+          "Friday": "17:30-21:30",
+          "Saturday": "17:30-21:30"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": false,
+            "validated": false,
+            "lot": true,
+            "valet": false
+          },
+          "RestaurantsReservations": true,
+          "OutdoorSeating": false,
+          "WiFi": "no",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": {
+            "romantic": false,
+            "intimate": false,
+            "touristy": false,
+            "hipster": false,
+            "divey": false,
+            "classy": false,
+            "trendy": false,
+            "upscale": false,
+            "casual": true
+          }
+        },
+        "business_stars": 4.0,
+        "review_info": [
+          {
+            "review_stars": 2.0,
+            "review_date": "2015-05-25 20:54:35",
+            "review_text": "Absolutely disappointing. As a matter of fact, this experience was so disappointing it caused me to take time out of my very busy life to write my first review ever. \n\nI'm someone who is happy when there is quantity. So I spend $60 here thinking that should do a good job filling me up (I order the 25$ sashimi bowl and 2 rolls) and I did not get filled up. The sashimi itself disappointed me as well due to the low quantity of cuts compared to kyoto's 25$ bowl. In addition, the fish itself I thought was less fresh. The 2 rolls were also small in comparison to Kyoto's. I'm never coming here again. Man I could have gotten 10 chipotle burrito's with those $60...."
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2013-04-23 19:18:42",
+            "review_text": "This is the best sushi in Santa Barbara, aside from maybe Arigato, which is absolutely not worth the money. Go, go, go!"
+          },
+          {
+            "review_stars": 3.0,
+            "review_date": "2013-01-09 23:59:06",
+            "review_text": "The restaurant has located to the Camino Real Marketplace area (actually, more like near Pacific Oaks) in Goleta, where Baja Fresh used to be. The ambiance is *totally* different. It's become a big business. They're still getting the hang of how to serve so many people, and seem always to be apologizing for slow service, when it's actually about the same as other places. \n\nThe food was not great the first few times I went, but the last time...yum...they were back on their game. It's worth a try!"
+          }
+        ]
+      },
+      {
+        "name": "Jeannine's American Bakery Restaurant",
+        "address": "3607 State St",
+        "city": "Santa Barbara",
+        "state": "CA",
+        "categories": "Food, Breakfast & Brunch, Bakeries, Restaurants, Coffee & Tea",
+        "hours": {
+          "Monday": "0:0-0:0",
+          "Wednesday": "7:30-13:30",
+          "Thursday": "7:30-13:30",
+          "Friday": "7:30-13:30",
+          "Saturday": "7:30-13:30",
+          "Sunday": "7:30-13:30"
+        },
+        "attributes": {
+          "BusinessParking": {
+            "garage": false,
+            "street": true,
+            "validated": false,
+            "lot": true,
+            "valet": false
+          },
+          "RestaurantsReservations": false,
+          "OutdoorSeating": true,
+          "WiFi": "free",
+          "RestaurantsTakeOut": true,
+          "RestaurantsGoodForGroups": true,
+          "Music": null,
+          "Ambience": {
+            "touristy": false,
+            "hipster": false,
+            "romantic": false,
+            "divey": false,
+            "intimate": false,
+            "trendy": false,
+            "upscale": false,
+            "classy": true,
+            "casual": true
+          }
+        },
+        "business_stars": 4.0,
+        "review_info": [
+          {
+            "review_stars": 5.0,
+            "review_date": "2022-01-17 18:21:51",
+            "review_text": "Amazing! Delicious! Can't say enough. From food to atmosphere to service. Just perfect. Right way to end a holiday weekend."
+          },
+          {
+            "review_stars": 5.0,
+            "review_date": "2022-01-12 23:49:00",
+            "review_text": "A Santa Barbara staple! I used to go to the downtown location, but after that one closed, I haven't been to Jeannine's since. Man, have I missed it!\n\nYou order at the counter and then find a table either indoors or outdoors. The space isn't too big, so if you're with a large group, it may be difficult to find seating. Staff was super friendly.\n\nIf you're a sweet brunch person, the banana Kahlua French toast is a MUST! The challah bread is fluffy and not too eggy as some french toasts can be, and the caramelized, Kahlua glazed bananas on top are sweet goodness. The Norwegian Benedict was nice and light with the smoked salmon, tomatoes, and cucumbers. The breakfast burrito was too heavy for me though. I loved the grilled tortilla, but the fillings alone were quite mushy. The crispy home fries on the side and salsa were much needed to add a bit of crunch and to cut the richness of the cheesy eggs and bacon. Nonetheless, Jeannine's honestly has a special place in my heart, and it's because of that banana Kahlua French toast!"
+          },
+          {
+            "review_stars": 4.0,
+            "review_date": "2022-01-12 05:15:32",
+            "review_text": "Jeannine's is a nice breakfast and brunch spot across from the wharf with ocean views. I ordered a simple two egg breakfast with toast and fresh squeezed orange juice.  I placed a to go order and enjoyed my breakfast in the sand! \n\nThe staff were very welcoming and quickly took my order. While I waited, I noticed how cute and quaint this place is. I was quickly served and left to the beach to enjoy. I would say my breakfast was about 3.5 and the juice and service was a 5! My eggs and potatoes were meh and sourdough was good. I think next time I will try a pastry (that seems to be the thing to get at Jeannine's)."
+          }
+        ]
+      }
+    ]
+  }
+]

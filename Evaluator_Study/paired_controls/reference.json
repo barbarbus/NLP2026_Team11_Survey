@@ -1,0 +1,455 @@
+{
+  "archive_sha256": "7bf200e5c3e7c6619bc5d1bf0305faeb55a8339a02ef28599248b638be1f67f2",
+  "excluded_source_count": 100,
+  "source_count": 32,
+  "items": [
+    {
+      "id": "P001",
+      "pair": 22,
+      "kind": "condition",
+      "source_ids": [
+        "13995"
+      ],
+      "expected": "UNSUPPORTED"
+    },
+    {
+      "id": "P002",
+      "pair": 3,
+      "kind": "entity",
+      "source_ids": [
+        "14551",
+        "14070"
+      ],
+      "expected": "SUPPORTED"
+    },
+    {
+      "id": "P003",
+      "pair": 9,
+      "kind": "number",
+      "source_ids": [
+        "13633"
+      ],
+      "expected": "SUPPORTED"
+    },
+    {
+      "id": "P004",
+      "pair": 18,
+      "kind": "condition",
+      "source_ids": [
+        "15031"
+      ],
+      "expected": "UNSUPPORTED"
+    },
+    {
+      "id": "P005",
+      "pair": 23,
+      "kind": "condition",
+      "source_ids": [
+        "14756"
+      ],
+      "expected": "SUPPORTED"
+    },
+    {
+      "id": "P006",
+      "pair": 3,
+      "kind": "entity",
+      "source_ids": [
+        "14551",
+        "14070"
+      ],
+      "expected": "UNSUPPORTED"
+    },
+    {
+      "id": "P007",
+      "pair": 15,
+      "kind": "number",
+      "source_ids": [
+        "14022"
+      ],
+      "expected": "SUPPORTED"
+    },
+    {
+      "id": "P008",
+      "pair": 15,
+      "kind": "number",
+      "source_ids": [
+        "14022"
+      ],
+      "expected": "UNSUPPORTED"
+    },
+    {
+      "id": "P009",
+      "pair": 19,
+      "kind": "condition",
+      "source_ids": [
+        "14039"
+      ],
+      "expected": "SUPPORTED"
+    },
+    {
+      "id": "P010",
+      "pair": 4,
+      "kind": "entity",
+      "source_ids": [
+        "14249",
+        "14080"
+      ],
+      "expected": "UNSUPPORTED"
+    },
+    {
+      "id": "P011",
+      "pair": 8,
+      "kind": "entity",
+      "source_ids": [
+        "13736",
+        "14496"
+      ],
+      "expected": "UNSUPPORTED"
+    },
+    {
+      "id": "P012",
+      "pair": 2,
+      "kind": "entity",
+      "source_ids": [
+        "14905",
+        "14289"
+      ],
+      "expected": "UNSUPPORTED"
+    },
+    {
+      "id": "P013",
+      "pair": 23,
+      "kind": "condition",
+      "source_ids": [
+        "14756"
+      ],
+      "expected": "UNSUPPORTED"
+    },
+    {
+      "id": "P014",
+      "pair": 20,
+      "kind": "condition",
+      "source_ids": [
+        "14618"
+      ],
+      "expected": "UNSUPPORTED"
+    },
+    {
+      "id": "P015",
+      "pair": 13,
+      "kind": "number",
+      "source_ids": [
+        "14009"
+      ],
+      "expected": "SUPPORTED"
+    },
+    {
+      "id": "P016",
+      "pair": 24,
+      "kind": "condition",
+      "source_ids": [
+        "14223"
+      ],
+      "expected": "UNSUPPORTED"
+    },
+    {
+      "id": "P017",
+      "pair": 21,
+      "kind": "condition",
+      "source_ids": [
+        "14530"
+      ],
+      "expected": "SUPPORTED"
+    },
+    {
+      "id": "P018",
+      "pair": 11,
+      "kind": "number",
+      "source_ids": [
+        "14694"
+      ],
+      "expected": "UNSUPPORTED"
+    },
+    {
+      "id": "P019",
+      "pair": 2,
+      "kind": "entity",
+      "source_ids": [
+        "14905",
+        "14289"
+      ],
+      "expected": "SUPPORTED"
+    },
+    {
+      "id": "P020",
+      "pair": 18,
+      "kind": "condition",
+      "source_ids": [
+        "15031"
+      ],
+      "expected": "SUPPORTED"
+    },
+    {
+      "id": "P021",
+      "pair": 12,
+      "kind": "number",
+      "source_ids": [
+        "13632"
+      ],
+      "expected": "UNSUPPORTED"
+    },
+    {
+      "id": "P022",
+      "pair": 16,
+      "kind": "number",
+      "source_ids": [
+        "13604"
+      ],
+      "expected": "UNSUPPORTED"
+    },
+    {
+      "id": "P023",
+      "pair": 7,
+      "kind": "entity",
+      "source_ids": [
+        "14894",
+        "13601"
+      ],
+      "expected": "SUPPORTED"
+    },
+    {
+      "id": "P024",
+      "pair": 22,
+      "kind": "condition",
+      "source_ids": [
+        "13995"
+      ],
+      "expected": "SUPPORTED"
+    },
+    {
+      "id": "P025",
+      "pair": 5,
+      "kind": "entity",
+      "source_ids": [
+        "14254",
+        "14918"
+      ],
+      "expected": "UNSUPPORTED"
+    },
+    {
+      "id": "P026",
+      "pair": 17,
+      "kind": "condition",
+      "source_ids": [
+        "14753"
+      ],
+      "expected": "UNSUPPORTED"
+    },
+    {
+      "id": "P027",
+      "pair": 5,
+      "kind": "entity",
+      "source_ids": [
+        "14254",
+        "14918"
+      ],
+      "expected": "SUPPORTED"
+    },
+    {
+      "id": "P028",
+      "pair": 21,
+      "kind": "condition",
+      "source_ids": [
+        "14530"
+      ],
+      "expected": "UNSUPPORTED"
+    },
+    {
+      "id": "P029",
+      "pair": 19,
+      "kind": "condition",
+      "source_ids": [
+        "14039"
+      ],
+      "expected": "UNSUPPORTED"
+    },
+    {
+      "id": "P030",
+      "pair": 10,
+      "kind": "number",
+      "source_ids": [
+        "13614"
+      ],
+      "expected": "SUPPORTED"
+    },
+    {
+      "id": "P031",
+      "pair": 24,
+      "kind": "condition",
+      "source_ids": [
+        "14223"
+      ],
+      "expected": "SUPPORTED"
+    },
+    {
+      "id": "P032",
+      "pair": 12,
+      "kind": "number",
+      "source_ids": [
+        "13632"
+      ],
+      "expected": "SUPPORTED"
+    },
+    {
+      "id": "P033",
+      "pair": 20,
+      "kind": "condition",
+      "source_ids": [
+        "14618"
+      ],
+      "expected": "SUPPORTED"
+    },
+    {
+      "id": "P034",
+      "pair": 1,
+      "kind": "entity",
+      "source_ids": [
+        "14072",
+        "14580"
+      ],
+      "expected": "SUPPORTED"
+    },
+    {
+      "id": "P035",
+      "pair": 7,
+      "kind": "entity",
+      "source_ids": [
+        "14894",
+        "13601"
+      ],
+      "expected": "UNSUPPORTED"
+    },
+    {
+      "id": "P036",
+      "pair": 17,
+      "kind": "condition",
+      "source_ids": [
+        "14753"
+      ],
+      "expected": "SUPPORTED"
+    },
+    {
+      "id": "P037",
+      "pair": 13,
+      "kind": "number",
+      "source_ids": [
+        "14009"
+      ],
+      "expected": "UNSUPPORTED"
+    },
+    {
+      "id": "P038",
+      "pair": 10,
+      "kind": "number",
+      "source_ids": [
+        "13614"
+      ],
+      "expected": "UNSUPPORTED"
+    },
+    {
+      "id": "P039",
+      "pair": 9,
+      "kind": "number",
+      "source_ids": [
+        "13633"
+      ],
+      "expected": "UNSUPPORTED"
+    },
+    {
+      "id": "P040",
+      "pair": 14,
+      "kind": "number",
+      "source_ids": [
+        "13713"
+      ],
+      "expected": "UNSUPPORTED"
+    },
+    {
+      "id": "P041",
+      "pair": 6,
+      "kind": "entity",
+      "source_ids": [
+        "14138",
+        "14778"
+      ],
+      "expected": "UNSUPPORTED"
+    },
+    {
+      "id": "P042",
+      "pair": 14,
+      "kind": "number",
+      "source_ids": [
+        "13713"
+      ],
+      "expected": "SUPPORTED"
+    },
+    {
+      "id": "P043",
+      "pair": 11,
+      "kind": "number",
+      "source_ids": [
+        "14694"
+      ],
+      "expected": "SUPPORTED"
+    },
+    {
+      "id": "P044",
+      "pair": 16,
+      "kind": "number",
+      "source_ids": [
+        "13604"
+      ],
+      "expected": "SUPPORTED"
+    },
+    {
+      "id": "P045",
+      "pair": 8,
+      "kind": "entity",
+      "source_ids": [
+        "13736",
+        "14496"
+      ],
+      "expected": "SUPPORTED"
+    },
+    {
+      "id": "P046",
+      "pair": 4,
+      "kind": "entity",
+      "source_ids": [
+        "14249",
+        "14080"
+      ],
+      "expected": "SUPPORTED"
+    },
+    {
+      "id": "P047",
+      "pair": 1,
+      "kind": "entity",
+      "source_ids": [
+        "14072",
+        "14580"
+      ],
+      "expected": "UNSUPPORTED"
+    },
+    {
+      "id": "P048",
+      "pair": 6,
+      "kind": "entity",
+      "source_ids": [
+        "14138",
+        "14778"
+      ],
+      "expected": "SUPPORTED"
+    }
+  ]
+}

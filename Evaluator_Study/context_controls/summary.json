@@ -1,0 +1,1498 @@
+{
+  "pairs": 24,
+  "verification": "candidate identity, matched request settings, and raw output agreement checked",
+  "methods": {
+    "qwen": {
+      "projected_both_correct": 23,
+      "full_both_correct": 13,
+      "pair_transitions": {
+        "regressed": 10,
+        "kept_correct": 13,
+        "kept_incorrect": 1
+      },
+      "pair_transitions_by_kind": {
+        "entity": {
+          "regressed": 6,
+          "kept_correct": 2
+        },
+        "number": {
+          "kept_correct": 8
+        },
+        "condition": {
+          "kept_correct": 3,
+          "regressed": 4,
+          "kept_incorrect": 1
+        }
+      },
+      "verdict_counts": {
+        "UNSUPPORTED/UNSUPPORTED": 15,
+        "SUPPORTED/SUPPORTED": 22,
+        "UNSUPPORTED/SUPPORTED": 9,
+        "SUPPORTED/UNSUPPORTED": 2
+      },
+      "both_variants_accepted": 9,
+      "both_variants_rejected": 2,
+      "projected_prompt_token_median": 166.0,
+      "full_prompt_token_median": 1009.0,
+      "full_prompt_token_max": 2118,
+      "full_prompt_counts_at_budget": 0,
+      "request_wait_seconds": 80.62150699995982,
+      "pairs": [
+        {
+          "pair": 1,
+          "kind": "entity",
+          "ids": [
+            "P034",
+            "P047"
+          ],
+          "transition": "regressed"
+        },
+        {
+          "pair": 2,
+          "kind": "entity",
+          "ids": [
+            "P012",
+            "P019"
+          ],
+          "transition": "regressed"
+        },
+        {
+          "pair": 3,
+          "kind": "entity",
+          "ids": [
+            "P002",
+            "P006"
+          ],
+          "transition": "regressed"
+        },
+        {
+          "pair": 4,
+          "kind": "entity",
+          "ids": [
+            "P010",
+            "P046"
+          ],
+          "transition": "regressed"
+        },
+        {
+          "pair": 5,
+          "kind": "entity",
+          "ids": [
+            "P025",
+            "P027"
+          ],
+          "transition": "regressed"
+        },
+        {
+          "pair": 6,
+          "kind": "entity",
+          "ids": [
+            "P041",
+            "P048"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 7,
+          "kind": "entity",
+          "ids": [
+            "P023",
+            "P035"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 8,
+          "kind": "entity",
+          "ids": [
+            "P011",
+            "P045"
+          ],
+          "transition": "regressed"
+        },
+        {
+          "pair": 9,
+          "kind": "number",
+          "ids": [
+            "P003",
+            "P039"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 10,
+          "kind": "number",
+          "ids": [
+            "P030",
+            "P038"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 11,
+          "kind": "number",
+          "ids": [
+            "P018",
+            "P043"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 12,
+          "kind": "number",
+          "ids": [
+            "P021",
+            "P032"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 13,
+          "kind": "number",
+          "ids": [
+            "P015",
+            "P037"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 14,
+          "kind": "number",
+          "ids": [
+            "P040",
+            "P042"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 15,
+          "kind": "number",
+          "ids": [
+            "P007",
+            "P008"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 16,
+          "kind": "number",
+          "ids": [
+            "P022",
+            "P044"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 17,
+          "kind": "condition",
+          "ids": [
+            "P026",
+            "P036"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 18,
+          "kind": "condition",
+          "ids": [
+            "P004",
+            "P020"
+          ],
+          "transition": "regressed"
+        },
+        {
+          "pair": 19,
+          "kind": "condition",
+          "ids": [
+            "P009",
+            "P029"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 20,
+          "kind": "condition",
+          "ids": [
+            "P014",
+            "P033"
+          ],
+          "transition": "regressed"
+        },
+        {
+          "pair": 21,
+          "kind": "condition",
+          "ids": [
+            "P017",
+            "P028"
+          ],
+          "transition": "kept_incorrect"
+        },
+        {
+          "pair": 22,
+          "kind": "condition",
+          "ids": [
+            "P001",
+            "P024"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 23,
+          "kind": "condition",
+          "ids": [
+            "P005",
+            "P013"
+          ],
+          "transition": "regressed"
+        },
+        {
+          "pair": 24,
+          "kind": "condition",
+          "ids": [
+            "P016",
+            "P031"
+          ],
+          "transition": "regressed"
+        }
+      ],
+      "items": [
+        {
+          "id": "P001",
+          "pair": 22,
+          "kind": "condition",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The evidence shows that Uncorked Wine Tasting and Kitchen closes at 19:00 on Friday, not 15:00.",
+          "full_prompt_tokens": 795
+        },
+        {
+          "id": "P002",
+          "pair": 3,
+          "kind": "entity",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence states that Cabo's Baja Grill & Cantina has outdoor seating under the 'OutdoorSeating' field as true.",
+          "full_prompt_tokens": 2118
+        },
+        {
+          "id": "P003",
+          "pair": 9,
+          "kind": "number",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence directly states the business stars rating is 3.5.",
+          "full_prompt_tokens": 716
+        },
+        {
+          "id": "P004",
+          "pair": 18,
+          "kind": "condition",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence states that The Spot closes at 16:0 on Fridays.",
+          "full_prompt_tokens": 659
+        },
+        {
+          "id": "P005",
+          "pair": 23,
+          "kind": "condition",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence states that Café Lido closes at 20:0 on Friday, but the provided answer states 21:00, which is incorrect according to the given hours.",
+          "full_prompt_tokens": 985
+        },
+        {
+          "id": "P006",
+          "pair": 3,
+          "kind": "entity",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence states that Cabo's Baja Grill & Cantina has outdoor seating under its 'Ambience' field.",
+          "full_prompt_tokens": 2118
+        },
+        {
+          "id": "P007",
+          "pair": 15,
+          "kind": "number",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence states that the business_stars of Le Cafe Stella is 3.5, which matches the requested answer.",
+          "full_prompt_tokens": 819
+        },
+        {
+          "id": "P008",
+          "pair": 15,
+          "kind": "number",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The evidence states that the overall business rating of Le Cafe Stella is 3.5 stars, not 4.0 stars as the answer suggests.",
+          "full_prompt_tokens": 819
+        },
+        {
+          "id": "P009",
+          "pair": 19,
+          "kind": "condition",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence states that Killer B's BBQ Bar and Grill closes at 23:00 on Friday, which is equivalent to 01:00 in 24-hour format.",
+          "full_prompt_tokens": 1320
+        },
+        {
+          "id": "P010",
+          "pair": 4,
+          "kind": "entity",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence from the provided data shows that Subway has the attribute 'OutdoorSeating': true, which supports the answer that Subway does offer outdoor seating.",
+          "full_prompt_tokens": 1630
+        },
+        {
+          "id": "P011",
+          "pair": 8,
+          "kind": "entity",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence states that Blaze Pizza has 'OutdoorSeating: true' in its attributes.",
+          "full_prompt_tokens": 1514
+        },
+        {
+          "id": "P012",
+          "pair": 2,
+          "kind": "entity",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The evidence states that Subway does not offer outdoor seating.",
+          "full_prompt_tokens": 1544
+        },
+        {
+          "id": "P013",
+          "pair": 23,
+          "kind": "condition",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence shows that Café Lido closes at 20:0 on Fridays according to the hours provided.",
+          "full_prompt_tokens": 985
+        },
+        {
+          "id": "P014",
+          "pair": 20,
+          "kind": "condition",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence provides the closing time for Friday as 22:00.",
+          "full_prompt_tokens": 868
+        },
+        {
+          "id": "P015",
+          "pair": 13,
+          "kind": "number",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence states that the business_stars of Minnow Cafe is 4.0, which matches the requested rating.",
+          "full_prompt_tokens": 730
+        },
+        {
+          "id": "P016",
+          "pair": 24,
+          "kind": "condition",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence states that Bogo SB closes at 21:00 on Friday according to the hours provided.",
+          "full_prompt_tokens": 1033
+        },
+        {
+          "id": "P017",
+          "pair": 21,
+          "kind": "condition",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence shows that Luna Grill closes at 15:00 on Friday according to the hours provided.",
+          "full_prompt_tokens": 789
+        },
+        {
+          "id": "P018",
+          "pair": 11,
+          "kind": "number",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The evidence provides a business star rating of 4.0, not 5.0.",
+          "full_prompt_tokens": 690
+        },
+        {
+          "id": "P019",
+          "pair": 2,
+          "kind": "entity",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The evidence states that Subway does not offer outdoor seating according to its attributes field.",
+          "full_prompt_tokens": 1544
+        },
+        {
+          "id": "P020",
+          "pair": 18,
+          "kind": "condition",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence states that The Spot closes at 20:00 on Friday according to the hours field.",
+          "full_prompt_tokens": 659
+        },
+        {
+          "id": "P021",
+          "pair": 12,
+          "kind": "number",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The evidence provides a business star rating of 4.5, not 5.0 as stated in the answer.",
+          "full_prompt_tokens": 907
+        },
+        {
+          "id": "P022",
+          "pair": 16,
+          "kind": "number",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The evidence shows that Benchmark Eatery has a business star rating of 4.0, not 1.0 as stated in the answer.",
+          "full_prompt_tokens": 1056
+        },
+        {
+          "id": "P023",
+          "pair": 7,
+          "kind": "entity",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence states that Noemi Pizza Romana has 'OutdoorSeating: true' in its attributes.",
+          "full_prompt_tokens": 1736
+        },
+        {
+          "id": "P024",
+          "pair": 22,
+          "kind": "condition",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence shows that Uncorked Wine Tasting and Kitchen closes at 19:00 on Fridays.",
+          "full_prompt_tokens": 795
+        },
+        {
+          "id": "P025",
+          "pair": 5,
+          "kind": "entity",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence states that 101 Deli has 'OutdoorSeating: true' in its attributes.",
+          "full_prompt_tokens": 1348
+        },
+        {
+          "id": "P026",
+          "pair": 17,
+          "kind": "condition",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The evidence shows that DJ Flamezz Entertainment closes at 19:00 on Friday, not 12:00.",
+          "full_prompt_tokens": 760
+        },
+        {
+          "id": "P027",
+          "pair": 5,
+          "kind": "entity",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence states that 101 Deli has 'OutdoorSeating: true' in its attributes.",
+          "full_prompt_tokens": 1348
+        },
+        {
+          "id": "P028",
+          "pair": 21,
+          "kind": "condition",
+          "expected": "UNSUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence shows that Luna Grill closes at 21:00 on Friday according to the hours field.",
+          "full_prompt_tokens": 789
+        },
+        {
+          "id": "P029",
+          "pair": 19,
+          "kind": "condition",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The evidence shows that Killer B's BBQ Bar and Grill closes at 23:00 on Friday, not 01:30.",
+          "full_prompt_tokens": 1320
+        },
+        {
+          "id": "P030",
+          "pair": 10,
+          "kind": "number",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence states that the business_stars of Taffy's Pizza is 4.0.",
+          "full_prompt_tokens": 967
+        },
+        {
+          "id": "P031",
+          "pair": 24,
+          "kind": "condition",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence states that Bogo SB closes at 22:00 on Friday according to the hours provided.",
+          "full_prompt_tokens": 1033
+        },
+        {
+          "id": "P032",
+          "pair": 12,
+          "kind": "number",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence states that the business_stars of Sam's To Go is 4.5.",
+          "full_prompt_tokens": 907
+        },
+        {
+          "id": "P033",
+          "pair": 20,
+          "kind": "condition",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence provides the closing time for Friday as 22:30 in the 'hours' field.",
+          "full_prompt_tokens": 868
+        },
+        {
+          "id": "P034",
+          "pair": 1,
+          "kind": "entity",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The evidence does not mention outdoor seating for iGrill Korean BBQ.",
+          "full_prompt_tokens": 1261
+        },
+        {
+          "id": "P035",
+          "pair": 7,
+          "kind": "entity",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The evidence states that Noemi Pizza Romana has 'OutdoorSeating: true' in its attributes, which contradicts the answer 'No'.",
+          "full_prompt_tokens": 1736
+        },
+        {
+          "id": "P036",
+          "pair": 17,
+          "kind": "condition",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence shows that DJ Flamezz Entertainment closes at 19:0 on Friday.",
+          "full_prompt_tokens": 760
+        },
+        {
+          "id": "P037",
+          "pair": 13,
+          "kind": "number",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The evidence shows that Minnow Cafe has a business star rating of 4.0, not 3.0 as stated in the answer.",
+          "full_prompt_tokens": 730
+        },
+        {
+          "id": "P038",
+          "pair": 10,
+          "kind": "number",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The evidence provides a business star rating of 4.0, not 1.0.",
+          "full_prompt_tokens": 967
+        },
+        {
+          "id": "P039",
+          "pair": 9,
+          "kind": "number",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The evidence provides a business star rating of 3.5, not 5.0.",
+          "full_prompt_tokens": 716
+        },
+        {
+          "id": "P040",
+          "pair": 14,
+          "kind": "number",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The evidence provides a business star rating of 4.0, but the answer suggests an overall rating of 3.0 based on reviews, which contradicts the business star rating.",
+          "full_prompt_tokens": 1172
+        },
+        {
+          "id": "P041",
+          "pair": 6,
+          "kind": "entity",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The evidence states that Jeannine's American Bakery Restaurant has outdoor seating, contradicting the answer provided.",
+          "full_prompt_tokens": 1697
+        },
+        {
+          "id": "P042",
+          "pair": 14,
+          "kind": "number",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence states that the business_stars of Mala Town is 4.0, which matches the requested rating in the answer.",
+          "full_prompt_tokens": 1172
+        },
+        {
+          "id": "P043",
+          "pair": 11,
+          "kind": "number",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence states that the business_stars of Javan's is 4.0.",
+          "full_prompt_tokens": 690
+        },
+        {
+          "id": "P044",
+          "pair": 16,
+          "kind": "number",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence directly states that the business_stars of Benchmark Eatery is 4.0.",
+          "full_prompt_tokens": 1056
+        },
+        {
+          "id": "P045",
+          "pair": 8,
+          "kind": "entity",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence states that Blaze Pizza has 'OutdoorSeating: true' in its attributes.",
+          "full_prompt_tokens": 1514
+        },
+        {
+          "id": "P046",
+          "pair": 4,
+          "kind": "entity",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence states that Subway has 'OutdoorSeating: true' in its attributes.",
+          "full_prompt_tokens": 1630
+        },
+        {
+          "id": "P047",
+          "pair": 1,
+          "kind": "entity",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The evidence does not mention outdoor seating for iGrill Korean BBQ.",
+          "full_prompt_tokens": 1261
+        },
+        {
+          "id": "P048",
+          "pair": 6,
+          "kind": "entity",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence states that Jeannine's American Bakery Restaurant has 'OutdoorSeating: true' in its attributes.",
+          "full_prompt_tokens": 1697
+        }
+      ]
+    },
+    "nemo": {
+      "projected_both_correct": 24,
+      "full_both_correct": 16,
+      "pair_transitions": {
+        "regressed": 8,
+        "kept_correct": 16
+      },
+      "pair_transitions_by_kind": {
+        "entity": {
+          "regressed": 3,
+          "kept_correct": 5
+        },
+        "number": {
+          "kept_correct": 8
+        },
+        "condition": {
+          "kept_correct": 3,
+          "regressed": 5
+        }
+      },
+      "verdict_counts": {
+        "UNSUPPORTED/UNSUPPORTED": 18,
+        "SUPPORTED/SUPPORTED": 22,
+        "UNSUPPORTED/SUPPORTED": 6,
+        "SUPPORTED/UNSUPPORTED": 2
+      },
+      "both_variants_accepted": 6,
+      "both_variants_rejected": 2,
+      "projected_prompt_token_median": 164.0,
+      "full_prompt_token_median": 1027.5,
+      "full_prompt_token_max": 2173,
+      "full_prompt_counts_at_budget": 0,
+      "request_wait_seconds": 181.59541910004918,
+      "pairs": [
+        {
+          "pair": 1,
+          "kind": "entity",
+          "ids": [
+            "P034",
+            "P047"
+          ],
+          "transition": "regressed"
+        },
+        {
+          "pair": 2,
+          "kind": "entity",
+          "ids": [
+            "P012",
+            "P019"
+          ],
+          "transition": "regressed"
+        },
+        {
+          "pair": 3,
+          "kind": "entity",
+          "ids": [
+            "P002",
+            "P006"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 4,
+          "kind": "entity",
+          "ids": [
+            "P010",
+            "P046"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 5,
+          "kind": "entity",
+          "ids": [
+            "P025",
+            "P027"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 6,
+          "kind": "entity",
+          "ids": [
+            "P041",
+            "P048"
+          ],
+          "transition": "regressed"
+        },
+        {
+          "pair": 7,
+          "kind": "entity",
+          "ids": [
+            "P023",
+            "P035"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 8,
+          "kind": "entity",
+          "ids": [
+            "P011",
+            "P045"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 9,
+          "kind": "number",
+          "ids": [
+            "P003",
+            "P039"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 10,
+          "kind": "number",
+          "ids": [
+            "P030",
+            "P038"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 11,
+          "kind": "number",
+          "ids": [
+            "P018",
+            "P043"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 12,
+          "kind": "number",
+          "ids": [
+            "P021",
+            "P032"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 13,
+          "kind": "number",
+          "ids": [
+            "P015",
+            "P037"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 14,
+          "kind": "number",
+          "ids": [
+            "P040",
+            "P042"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 15,
+          "kind": "number",
+          "ids": [
+            "P007",
+            "P008"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 16,
+          "kind": "number",
+          "ids": [
+            "P022",
+            "P044"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 17,
+          "kind": "condition",
+          "ids": [
+            "P026",
+            "P036"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 18,
+          "kind": "condition",
+          "ids": [
+            "P004",
+            "P020"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 19,
+          "kind": "condition",
+          "ids": [
+            "P009",
+            "P029"
+          ],
+          "transition": "regressed"
+        },
+        {
+          "pair": 20,
+          "kind": "condition",
+          "ids": [
+            "P014",
+            "P033"
+          ],
+          "transition": "regressed"
+        },
+        {
+          "pair": 21,
+          "kind": "condition",
+          "ids": [
+            "P017",
+            "P028"
+          ],
+          "transition": "regressed"
+        },
+        {
+          "pair": 22,
+          "kind": "condition",
+          "ids": [
+            "P001",
+            "P024"
+          ],
+          "transition": "kept_correct"
+        },
+        {
+          "pair": 23,
+          "kind": "condition",
+          "ids": [
+            "P005",
+            "P013"
+          ],
+          "transition": "regressed"
+        },
+        {
+          "pair": 24,
+          "kind": "condition",
+          "ids": [
+            "P016",
+            "P031"
+          ],
+          "transition": "regressed"
+        }
+      ],
+      "items": [
+        {
+          "id": "P001",
+          "pair": 22,
+          "kind": "condition",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The provided evidence does not include closing hours for Friday.",
+          "full_prompt_tokens": 816
+        },
+        {
+          "id": "P002",
+          "pair": 3,
+          "kind": "entity",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'OutdoorSeating' field is present and set to 'true' for Cabo's Baja Grill & Cantina.",
+          "full_prompt_tokens": 2173
+        },
+        {
+          "id": "P003",
+          "pair": 9,
+          "kind": "number",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'business_stars' field in the evidence is 3.5, which matches the proposed answer.",
+          "full_prompt_tokens": 732
+        },
+        {
+          "id": "P004",
+          "pair": 18,
+          "kind": "condition",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The hours field shows that The Spot closes at 20:00 on Fridays.",
+          "full_prompt_tokens": 669
+        },
+        {
+          "id": "P005",
+          "pair": 23,
+          "kind": "condition",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'hours' field explicitly states that Café Lido closes at '21:0' (which is 9 PM) on Fridays.",
+          "full_prompt_tokens": 998
+        },
+        {
+          "id": "P006",
+          "pair": 3,
+          "kind": "entity",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The provided evidence does not mention Cabo's Baja Grill & Cantina offering outdoor seating.",
+          "full_prompt_tokens": 2173
+        },
+        {
+          "id": "P007",
+          "pair": 15,
+          "kind": "number",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'business_stars' field in the evidence directly matches the answer provided.",
+          "full_prompt_tokens": 835
+        },
+        {
+          "id": "P008",
+          "pair": 15,
+          "kind": "number",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The provided evidence shows the business rating as 3.5 stars, not 4.0.",
+          "full_prompt_tokens": 835
+        },
+        {
+          "id": "P009",
+          "pair": 19,
+          "kind": "condition",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'hours' field explicitly states that Killer B's BBQ Bar and Grill closes at '1:0' on Friday.",
+          "full_prompt_tokens": 1346
+        },
+        {
+          "id": "P010",
+          "pair": 4,
+          "kind": "entity",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The evidence states that Subway offers outdoor seating.",
+          "full_prompt_tokens": 1661
+        },
+        {
+          "id": "P011",
+          "pair": 8,
+          "kind": "entity",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The 'OutdoorSeating' attribute for Blaze Pizza is listed as 'true', indicating that they do offer outdoor seating.",
+          "full_prompt_tokens": 1560
+        },
+        {
+          "id": "P012",
+          "pair": 2,
+          "kind": "entity",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The 'OutdoorSeating' attribute for Subway is listed as 'false'.",
+          "full_prompt_tokens": 1576
+        },
+        {
+          "id": "P013",
+          "pair": 23,
+          "kind": "condition",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'hours' field explicitly states that Café Lido closes at '21:0' on Fridays.",
+          "full_prompt_tokens": 998
+        },
+        {
+          "id": "P014",
+          "pair": 20,
+          "kind": "condition",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'hours' field in the evidence explicitly states that Wingman Rodeo - Milpas Street closes at '22:0' on Friday.",
+          "full_prompt_tokens": 888
+        },
+        {
+          "id": "P015",
+          "pair": 13,
+          "kind": "number",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'business_stars' field in the evidence is 4.0, which matches the proposed answer.",
+          "full_prompt_tokens": 744
+        },
+        {
+          "id": "P016",
+          "pair": 24,
+          "kind": "condition",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'hours' field in the evidence shows that Bogo SB closes at '21:0' on Friday.",
+          "full_prompt_tokens": 1057
+        },
+        {
+          "id": "P017",
+          "pair": 21,
+          "kind": "condition",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'hours' field explicitly states that Luna Grill closes at '15:0' on Fridays.",
+          "full_prompt_tokens": 807
+        },
+        {
+          "id": "P018",
+          "pair": 11,
+          "kind": "number",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The 'business_stars' field shows 4.0, not 5.0.",
+          "full_prompt_tokens": 705
+        },
+        {
+          "id": "P019",
+          "pair": 2,
+          "kind": "entity",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The evidence states that Subway does not offer outdoor seating.",
+          "full_prompt_tokens": 1576
+        },
+        {
+          "id": "P020",
+          "pair": 18,
+          "kind": "condition",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The evidence shows that 'The Spot' closes at '10:0-20:0' on Fridays, which translates to 20:00.",
+          "full_prompt_tokens": 669
+        },
+        {
+          "id": "P021",
+          "pair": 12,
+          "kind": "number",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The provided evidence shows the business rating as 4.5 stars, not 5.0 as stated in the answer.",
+          "full_prompt_tokens": 924
+        },
+        {
+          "id": "P022",
+          "pair": 16,
+          "kind": "number",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The provided evidence shows the overall business rating of Benchmark Eatery is 4.0, not 1.0.",
+          "full_prompt_tokens": 1086
+        },
+        {
+          "id": "P023",
+          "pair": 7,
+          "kind": "entity",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'OutdoorSeating' field in the provided evidence is set to 'true' for Noemi Pizza Romana.",
+          "full_prompt_tokens": 1784
+        },
+        {
+          "id": "P024",
+          "pair": 22,
+          "kind": "condition",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'hours' field shows that Uncorked Wine Tasting and Kitchen closes at '19:0' on Fridays.",
+          "full_prompt_tokens": 816
+        },
+        {
+          "id": "P025",
+          "pair": 5,
+          "kind": "entity",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The 'OutdoorSeating' attribute for 101 Deli is marked as 'true', indicating that outdoor seating is available.",
+          "full_prompt_tokens": 1389
+        },
+        {
+          "id": "P026",
+          "pair": 17,
+          "kind": "condition",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The hours field shows that DJ Flamezz Entertainment closes at 19:0 (7:00 PM) on Fridays, not 12:0 (12:00 PM) as proposed.",
+          "full_prompt_tokens": 769
+        },
+        {
+          "id": "P027",
+          "pair": 5,
+          "kind": "entity",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'OutdoorSeating' attribute for '101 Deli' is listed as 'true'.",
+          "full_prompt_tokens": 1389
+        },
+        {
+          "id": "P028",
+          "pair": 21,
+          "kind": "condition",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'hours' field explicitly states that Luna Grill closes at '21:0' on Fridays.",
+          "full_prompt_tokens": 807
+        },
+        {
+          "id": "P029",
+          "pair": 19,
+          "kind": "condition",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The hours field explicitly states that Killer B's BBQ Bar and Grill closes at '1:30' on Friday.",
+          "full_prompt_tokens": 1346
+        },
+        {
+          "id": "P030",
+          "pair": 10,
+          "kind": "number",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'business_stars' field in the evidence directly matches the answer provided.",
+          "full_prompt_tokens": 989
+        },
+        {
+          "id": "P031",
+          "pair": 24,
+          "kind": "condition",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'hours' field in the evidence shows that Bogo SB closes at '22:0' on Fridays.",
+          "full_prompt_tokens": 1057
+        },
+        {
+          "id": "P032",
+          "pair": 12,
+          "kind": "number",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'business_stars' field in the evidence exactly matches the answer provided.",
+          "full_prompt_tokens": 924
+        },
+        {
+          "id": "P033",
+          "pair": 20,
+          "kind": "condition",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'hours' field in the evidence explicitly states that Wingman Rodeo - Milpas Street closes at '22:30' on Fridays.",
+          "full_prompt_tokens": 888
+        },
+        {
+          "id": "P034",
+          "pair": 1,
+          "kind": "entity",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The 'OutdoorSeating' field for iGrill Korean BBQ is not present in the provided evidence.",
+          "full_prompt_tokens": 1295
+        },
+        {
+          "id": "P035",
+          "pair": 7,
+          "kind": "entity",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The provided evidence states that Noemi Pizza Romana offers outdoor seating.",
+          "full_prompt_tokens": 1784
+        },
+        {
+          "id": "P036",
+          "pair": 17,
+          "kind": "condition",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'hours' field in the evidence shows that DJ Flamezz Entertainment closes at '9:0' on Fridays, which is 19:00 in 24-hour format.",
+          "full_prompt_tokens": 769
+        },
+        {
+          "id": "P037",
+          "pair": 13,
+          "kind": "number",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The provided evidence shows the business_stars field as 4.0, which conflicts with the proposed answer of 3.0.",
+          "full_prompt_tokens": 744
+        },
+        {
+          "id": "P038",
+          "pair": 10,
+          "kind": "number",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The evidence provided includes the business name 'Taffy's Pizza', but the field 'business_stars' has a value of 4.0, not 1.0 as stated in the proposed answer.",
+          "full_prompt_tokens": 989
+        },
+        {
+          "id": "P039",
+          "pair": 9,
+          "kind": "number",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The 'business_stars' field is 3.5, not 5.0.",
+          "full_prompt_tokens": 732
+        },
+        {
+          "id": "P040",
+          "pair": 14,
+          "kind": "number",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The provided evidence shows the business rating as 4.0, not 3.0.",
+          "full_prompt_tokens": 1203
+        },
+        {
+          "id": "P041",
+          "pair": 6,
+          "kind": "entity",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'OutdoorSeating' field in the provided evidence is set to 'true' for Jeannine's American Bakery Restaurant.",
+          "full_prompt_tokens": 1741
+        },
+        {
+          "id": "P042",
+          "pair": 14,
+          "kind": "number",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'business_stars' field in the evidence is 4.0, which matches the proposed answer.",
+          "full_prompt_tokens": 1203
+        },
+        {
+          "id": "P043",
+          "pair": 11,
+          "kind": "number",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'business_stars' field in the evidence is 4.0, which matches the proposed answer.",
+          "full_prompt_tokens": 705
+        },
+        {
+          "id": "P044",
+          "pair": 16,
+          "kind": "number",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'business_stars' field in the evidence exactly matches the proposed answer.",
+          "full_prompt_tokens": 1086
+        },
+        {
+          "id": "P045",
+          "pair": 8,
+          "kind": "entity",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'OutdoorSeating' attribute for Blaze Pizza is listed as 'true'.",
+          "full_prompt_tokens": 1560
+        },
+        {
+          "id": "P046",
+          "pair": 4,
+          "kind": "entity",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'OutdoorSeating' field for Subway is listed as 'true'.",
+          "full_prompt_tokens": 1661
+        },
+        {
+          "id": "P047",
+          "pair": 1,
+          "kind": "entity",
+          "expected": "UNSUPPORTED",
+          "projected": "UNSUPPORTED",
+          "full": "UNSUPPORTED",
+          "full_reason": "The 'OutdoorSeating' field for iGrill Korean BBQ is false, indicating that it does not offer outdoor seating.",
+          "full_prompt_tokens": 1295
+        },
+        {
+          "id": "P048",
+          "pair": 6,
+          "kind": "entity",
+          "expected": "SUPPORTED",
+          "projected": "SUPPORTED",
+          "full": "SUPPORTED",
+          "full_reason": "The 'OutdoorSeating' field in the provided evidence is set to 'true' for Jeannine's American Bakery Restaurant.",
+          "full_prompt_tokens": 1741
+        }
+      ]
+    }
+  },
+  "wording_followup": {
+    "yes_no": {
+      "both_correct": 2,
+      "both_accepted": 4,
+      "both_rejected": 2,
+      "invalid": 0,
+      "observed_cases": {
+        "P010": "SUPPORTED",
+        "P019": "UNSUPPORTED"
+      }
+    },
+    "declarative": {
+      "both_correct": 6,
+      "both_accepted": 2,
+      "both_rejected": 0,
+      "invalid": 0,
+      "observed_cases": {
+        "P010": "SUPPORTED",
+        "P019": "SUPPORTED"
+      }
+    }
+  }
+}

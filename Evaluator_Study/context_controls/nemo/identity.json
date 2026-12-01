@@ -1,0 +1,24 @@
+{
+  "name": "mistral-nemo:latest",
+  "model": "mistral-nemo:latest",
+  "modified_at": "2026-08-19T10:14:55.2841894+08:00",
+  "size": 7071713227,
+  "digest": "e7e06d107c6c86ed0cf45445f1790720b5092149c4c95f4d965844e9afbfdc89",
+  "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "llama",
+    "families": [
+      "llama"
+    ],
+    "parameter_size": "12.2B",
+    "quantization_level": "Q4_0",
+    "context_length": 1024000,
+    "embedding_length": 5120,
+    "runner": "ggml"
+  },
+  "capabilities": [
+    "completion",
+    "tools"
+  ]
+}

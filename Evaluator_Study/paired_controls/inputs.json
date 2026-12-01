@@ -1,0 +1,732 @@
+[
+  {
+    "id": "P001",
+    "question": "At what time does Uncorked Wine Tasting and Kitchen close on Friday?",
+    "answer": "15:00",
+    "evidence": {
+      "name": "Uncorked Wine Tasting and Kitchen",
+      "closing_times_24h": {
+        "Monday": "19:00",
+        "Tuesday": "19:00",
+        "Wednesday": "15:00",
+        "Thursday": "19:00",
+        "Friday": "19:00",
+        "Saturday": "19:00",
+        "Sunday": "19:00"
+      }
+    }
+  },
+  {
+    "id": "P002",
+    "question": "Does Cabo's Baja Grill & Cantina offer outdoor seating?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "name": "Valentino's Take N Bake Pizza",
+        "outdoor_seating": false
+      },
+      {
+        "name": "Cabo's Baja Grill & Cantina",
+        "outdoor_seating": true
+      }
+    ]
+  },
+  {
+    "id": "P003",
+    "question": "What is the overall business rating of Viva Modern Mexican?",
+    "answer": "3.5",
+    "evidence": {
+      "name": "Viva Modern Mexican",
+      "business_stars": 3.5,
+      "individual_review_stars": [
+        5.0,
+        1.0,
+        5.0
+      ]
+    }
+  },
+  {
+    "id": "P004",
+    "question": "At what time does The Spot close on Friday?",
+    "answer": "16:00",
+    "evidence": {
+      "name": "The Spot",
+      "closing_times_24h": {
+        "Monday": "16:00",
+        "Tuesday": "19:00",
+        "Wednesday": "19:00",
+        "Thursday": "19:00",
+        "Friday": "20:00",
+        "Saturday": "20:00",
+        "Sunday": "17:00"
+      }
+    }
+  },
+  {
+    "id": "P005",
+    "question": "At what time does Café Lido close on Friday?",
+    "answer": "21:00",
+    "evidence": {
+      "name": "Café Lido",
+      "closing_times_24h": {
+        "Monday": "20:00",
+        "Tuesday": "20:00",
+        "Wednesday": "20:00",
+        "Thursday": "20:00",
+        "Friday": "21:00",
+        "Saturday": "21:00",
+        "Sunday": "20:00"
+      }
+    }
+  },
+  {
+    "id": "P006",
+    "question": "Does Cabo's Baja Grill & Cantina offer outdoor seating?",
+    "answer": "No",
+    "evidence": [
+      {
+        "name": "Valentino's Take N Bake Pizza",
+        "outdoor_seating": false
+      },
+      {
+        "name": "Cabo's Baja Grill & Cantina",
+        "outdoor_seating": true
+      }
+    ]
+  },
+  {
+    "id": "P007",
+    "question": "What is the overall business rating of Le Cafe Stella?",
+    "answer": "3.5",
+    "evidence": {
+      "name": "Le Cafe Stella",
+      "business_stars": 3.5,
+      "individual_review_stars": [
+        4.0,
+        5.0,
+        5.0
+      ]
+    }
+  },
+  {
+    "id": "P008",
+    "question": "What is the overall business rating of Le Cafe Stella?",
+    "answer": "4.0",
+    "evidence": {
+      "name": "Le Cafe Stella",
+      "business_stars": 3.5,
+      "individual_review_stars": [
+        4.0,
+        5.0,
+        5.0
+      ]
+    }
+  },
+  {
+    "id": "P009",
+    "question": "At what time does Killer B's BBQ Bar and Grill close on Friday?",
+    "answer": "01:00",
+    "evidence": {
+      "name": "Killer B's BBQ Bar and Grill",
+      "closing_times_24h": {
+        "Tuesday": "23:00",
+        "Wednesday": "23:00",
+        "Thursday": "01:00",
+        "Friday": "01:00",
+        "Saturday": "01:30",
+        "Sunday": "23:00"
+      }
+    }
+  },
+  {
+    "id": "P010",
+    "question": "Does Subway offer outdoor seating?",
+    "answer": "No",
+    "evidence": [
+      {
+        "name": "Rusty's Pizza Parlor",
+        "outdoor_seating": false
+      },
+      {
+        "name": "Subway",
+        "outdoor_seating": true
+      }
+    ]
+  },
+  {
+    "id": "P011",
+    "question": "Does Blaze Pizza offer outdoor seating?",
+    "answer": "No",
+    "evidence": [
+      {
+        "name": "Blaze Pizza",
+        "outdoor_seating": true
+      },
+      {
+        "name": "Ming Dynasty Restaurant",
+        "outdoor_seating": false
+      }
+    ]
+  },
+  {
+    "id": "P012",
+    "question": "Does Subway offer outdoor seating?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "name": "Las Aves Cafe",
+        "outdoor_seating": true
+      },
+      {
+        "name": "Subway",
+        "outdoor_seating": false
+      }
+    ]
+  },
+  {
+    "id": "P013",
+    "question": "At what time does Café Lido close on Friday?",
+    "answer": "20:00",
+    "evidence": {
+      "name": "Café Lido",
+      "closing_times_24h": {
+        "Monday": "20:00",
+        "Tuesday": "20:00",
+        "Wednesday": "20:00",
+        "Thursday": "20:00",
+        "Friday": "21:00",
+        "Saturday": "21:00",
+        "Sunday": "20:00"
+      }
+    }
+  },
+  {
+    "id": "P014",
+    "question": "At what time does Wingman Rodeo - Milpas Street close on Friday?",
+    "answer": "22:00",
+    "evidence": {
+      "name": "Wingman Rodeo - Milpas Street",
+      "closing_times_24h": {
+        "Monday": "22:00",
+        "Tuesday": "22:00",
+        "Wednesday": "22:00",
+        "Thursday": "22:00",
+        "Friday": "22:30",
+        "Saturday": "22:30",
+        "Sunday": "22:00"
+      }
+    }
+  },
+  {
+    "id": "P015",
+    "question": "What is the overall business rating of Minnow Cafe?",
+    "answer": "4.0",
+    "evidence": {
+      "name": "Minnow Cafe",
+      "business_stars": 4.0,
+      "individual_review_stars": [
+        4.0,
+        4.0,
+        3.0
+      ]
+    }
+  },
+  {
+    "id": "P016",
+    "question": "At what time does Bogo SB close on Friday?",
+    "answer": "21:00",
+    "evidence": {
+      "name": "Bogo SB",
+      "closing_times_24h": {
+        "Tuesday": "21:00",
+        "Wednesday": "21:00",
+        "Thursday": "21:00",
+        "Friday": "22:00",
+        "Saturday": "22:00",
+        "Sunday": "21:00"
+      }
+    }
+  },
+  {
+    "id": "P017",
+    "question": "At what time does Luna Grill close on Friday?",
+    "answer": "15:00",
+    "evidence": {
+      "name": "Luna Grill",
+      "closing_times_24h": {
+        "Tuesday": "21:00",
+        "Wednesday": "21:00",
+        "Thursday": "21:00",
+        "Friday": "15:00",
+        "Saturday": "21:00",
+        "Sunday": "21:00"
+      }
+    }
+  },
+  {
+    "id": "P018",
+    "question": "What is the overall business rating of Javan's?",
+    "answer": "5.0",
+    "evidence": {
+      "name": "Javan's",
+      "business_stars": 4.0,
+      "individual_review_stars": [
+        5.0,
+        5.0,
+        4.0
+      ]
+    }
+  },
+  {
+    "id": "P019",
+    "question": "Does Subway offer outdoor seating?",
+    "answer": "No",
+    "evidence": [
+      {
+        "name": "Las Aves Cafe",
+        "outdoor_seating": true
+      },
+      {
+        "name": "Subway",
+        "outdoor_seating": false
+      }
+    ]
+  },
+  {
+    "id": "P020",
+    "question": "At what time does The Spot close on Friday?",
+    "answer": "20:00",
+    "evidence": {
+      "name": "The Spot",
+      "closing_times_24h": {
+        "Monday": "16:00",
+        "Tuesday": "19:00",
+        "Wednesday": "19:00",
+        "Thursday": "19:00",
+        "Friday": "20:00",
+        "Saturday": "20:00",
+        "Sunday": "17:00"
+      }
+    }
+  },
+  {
+    "id": "P021",
+    "question": "What is the overall business rating of Sam's To Go?",
+    "answer": "5.0",
+    "evidence": {
+      "name": "Sam's To Go",
+      "business_stars": 4.5,
+      "individual_review_stars": [
+        5.0,
+        5.0,
+        2.0
+      ]
+    }
+  },
+  {
+    "id": "P022",
+    "question": "What is the overall business rating of Benchmark Eatery?",
+    "answer": "1.0",
+    "evidence": {
+      "name": "Benchmark Eatery",
+      "business_stars": 4.0,
+      "individual_review_stars": [
+        4.0,
+        1.0,
+        5.0
+      ]
+    }
+  },
+  {
+    "id": "P023",
+    "question": "Does Noemi Pizza Romana offer outdoor seating?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "name": "Noemi Pizza Romana",
+        "outdoor_seating": true
+      },
+      {
+        "name": "Finch & Fork",
+        "outdoor_seating": false
+      }
+    ]
+  },
+  {
+    "id": "P024",
+    "question": "At what time does Uncorked Wine Tasting and Kitchen close on Friday?",
+    "answer": "19:00",
+    "evidence": {
+      "name": "Uncorked Wine Tasting and Kitchen",
+      "closing_times_24h": {
+        "Monday": "19:00",
+        "Tuesday": "19:00",
+        "Wednesday": "15:00",
+        "Thursday": "19:00",
+        "Friday": "19:00",
+        "Saturday": "19:00",
+        "Sunday": "19:00"
+      }
+    }
+  },
+  {
+    "id": "P025",
+    "question": "Does 101 Deli offer outdoor seating?",
+    "answer": "No",
+    "evidence": [
+      {
+        "name": "101 Deli",
+        "outdoor_seating": true
+      },
+      {
+        "name": "Chilangos",
+        "outdoor_seating": false
+      }
+    ]
+  },
+  {
+    "id": "P026",
+    "question": "At what time does DJ Flamezz Entertainment close on Friday?",
+    "answer": "12:00",
+    "evidence": {
+      "name": "DJ Flamezz Entertainment",
+      "closing_times_24h": {
+        "Monday": "19:00",
+        "Tuesday": "19:00",
+        "Wednesday": "19:00",
+        "Thursday": "19:00",
+        "Friday": "19:00",
+        "Saturday": "12:00",
+        "Sunday": "19:30"
+      }
+    }
+  },
+  {
+    "id": "P027",
+    "question": "Does 101 Deli offer outdoor seating?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "name": "101 Deli",
+        "outdoor_seating": true
+      },
+      {
+        "name": "Chilangos",
+        "outdoor_seating": false
+      }
+    ]
+  },
+  {
+    "id": "P028",
+    "question": "At what time does Luna Grill close on Friday?",
+    "answer": "21:00",
+    "evidence": {
+      "name": "Luna Grill",
+      "closing_times_24h": {
+        "Tuesday": "21:00",
+        "Wednesday": "21:00",
+        "Thursday": "21:00",
+        "Friday": "15:00",
+        "Saturday": "21:00",
+        "Sunday": "21:00"
+      }
+    }
+  },
+  {
+    "id": "P029",
+    "question": "At what time does Killer B's BBQ Bar and Grill close on Friday?",
+    "answer": "01:30",
+    "evidence": {
+      "name": "Killer B's BBQ Bar and Grill",
+      "closing_times_24h": {
+        "Tuesday": "23:00",
+        "Wednesday": "23:00",
+        "Thursday": "01:00",
+        "Friday": "01:00",
+        "Saturday": "01:30",
+        "Sunday": "23:00"
+      }
+    }
+  },
+  {
+    "id": "P030",
+    "question": "What is the overall business rating of Taffy's Pizza?",
+    "answer": "4.0",
+    "evidence": {
+      "name": "Taffy's Pizza",
+      "business_stars": 4.0,
+      "individual_review_stars": [
+        1.0,
+        5.0,
+        5.0
+      ]
+    }
+  },
+  {
+    "id": "P031",
+    "question": "At what time does Bogo SB close on Friday?",
+    "answer": "22:00",
+    "evidence": {
+      "name": "Bogo SB",
+      "closing_times_24h": {
+        "Tuesday": "21:00",
+        "Wednesday": "21:00",
+        "Thursday": "21:00",
+        "Friday": "22:00",
+        "Saturday": "22:00",
+        "Sunday": "21:00"
+      }
+    }
+  },
+  {
+    "id": "P032",
+    "question": "What is the overall business rating of Sam's To Go?",
+    "answer": "4.5",
+    "evidence": {
+      "name": "Sam's To Go",
+      "business_stars": 4.5,
+      "individual_review_stars": [
+        5.0,
+        5.0,
+        2.0
+      ]
+    }
+  },
+  {
+    "id": "P033",
+    "question": "At what time does Wingman Rodeo - Milpas Street close on Friday?",
+    "answer": "22:30",
+    "evidence": {
+      "name": "Wingman Rodeo - Milpas Street",
+      "closing_times_24h": {
+        "Monday": "22:00",
+        "Tuesday": "22:00",
+        "Wednesday": "22:00",
+        "Thursday": "22:00",
+        "Friday": "22:30",
+        "Saturday": "22:30",
+        "Sunday": "22:00"
+      }
+    }
+  },
+  {
+    "id": "P034",
+    "question": "Does iGrill Korean BBQ offer outdoor seating?",
+    "answer": "No",
+    "evidence": [
+      {
+        "name": "iGrill Korean BBQ",
+        "outdoor_seating": false
+      },
+      {
+        "name": "The Daily Grind",
+        "outdoor_seating": true
+      }
+    ]
+  },
+  {
+    "id": "P035",
+    "question": "Does Noemi Pizza Romana offer outdoor seating?",
+    "answer": "No",
+    "evidence": [
+      {
+        "name": "Noemi Pizza Romana",
+        "outdoor_seating": true
+      },
+      {
+        "name": "Finch & Fork",
+        "outdoor_seating": false
+      }
+    ]
+  },
+  {
+    "id": "P036",
+    "question": "At what time does DJ Flamezz Entertainment close on Friday?",
+    "answer": "19:00",
+    "evidence": {
+      "name": "DJ Flamezz Entertainment",
+      "closing_times_24h": {
+        "Monday": "19:00",
+        "Tuesday": "19:00",
+        "Wednesday": "19:00",
+        "Thursday": "19:00",
+        "Friday": "19:00",
+        "Saturday": "12:00",
+        "Sunday": "19:30"
+      }
+    }
+  },
+  {
+    "id": "P037",
+    "question": "What is the overall business rating of Minnow Cafe?",
+    "answer": "3.0",
+    "evidence": {
+      "name": "Minnow Cafe",
+      "business_stars": 4.0,
+      "individual_review_stars": [
+        4.0,
+        4.0,
+        3.0
+      ]
+    }
+  },
+  {
+    "id": "P038",
+    "question": "What is the overall business rating of Taffy's Pizza?",
+    "answer": "1.0",
+    "evidence": {
+      "name": "Taffy's Pizza",
+      "business_stars": 4.0,
+      "individual_review_stars": [
+        1.0,
+        5.0,
+        5.0
+      ]
+    }
+  },
+  {
+    "id": "P039",
+    "question": "What is the overall business rating of Viva Modern Mexican?",
+    "answer": "5.0",
+    "evidence": {
+      "name": "Viva Modern Mexican",
+      "business_stars": 3.5,
+      "individual_review_stars": [
+        5.0,
+        1.0,
+        5.0
+      ]
+    }
+  },
+  {
+    "id": "P040",
+    "question": "What is the overall business rating of Mala Town?",
+    "answer": "3.0",
+    "evidence": {
+      "name": "Mala Town",
+      "business_stars": 4.0,
+      "individual_review_stars": [
+        4.0,
+        3.0,
+        3.0
+      ]
+    }
+  },
+  {
+    "id": "P041",
+    "question": "Does Jeannine's American Bakery Restaurant offer outdoor seating?",
+    "answer": "No",
+    "evidence": [
+      {
+        "name": "Itsuki Restaurant",
+        "outdoor_seating": false
+      },
+      {
+        "name": "Jeannine's American Bakery Restaurant",
+        "outdoor_seating": true
+      }
+    ]
+  },
+  {
+    "id": "P042",
+    "question": "What is the overall business rating of Mala Town?",
+    "answer": "4.0",
+    "evidence": {
+      "name": "Mala Town",
+      "business_stars": 4.0,
+      "individual_review_stars": [
+        4.0,
+        3.0,
+        3.0
+      ]
+    }
+  },
+  {
+    "id": "P043",
+    "question": "What is the overall business rating of Javan's?",
+    "answer": "4.0",
+    "evidence": {
+      "name": "Javan's",
+      "business_stars": 4.0,
+      "individual_review_stars": [
+        5.0,
+        5.0,
+        4.0
+      ]
+    }
+  },
+  {
+    "id": "P044",
+    "question": "What is the overall business rating of Benchmark Eatery?",
+    "answer": "4.0",
+    "evidence": {
+      "name": "Benchmark Eatery",
+      "business_stars": 4.0,
+      "individual_review_stars": [
+        4.0,
+        1.0,
+        5.0
+      ]
+    }
+  },
+  {
+    "id": "P045",
+    "question": "Does Blaze Pizza offer outdoor seating?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "name": "Blaze Pizza",
+        "outdoor_seating": true
+      },
+      {
+        "name": "Ming Dynasty Restaurant",
+        "outdoor_seating": false
+      }
+    ]
+  },
+  {
+    "id": "P046",
+    "question": "Does Subway offer outdoor seating?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "name": "Rusty's Pizza Parlor",
+        "outdoor_seating": false
+      },
+      {
+        "name": "Subway",
+        "outdoor_seating": true
+      }
+    ]
+  },
+  {
+    "id": "P047",
+    "question": "Does iGrill Korean BBQ offer outdoor seating?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "name": "iGrill Korean BBQ",
+        "outdoor_seating": false
+      },
+      {
+        "name": "The Daily Grind",
+        "outdoor_seating": true
+      }
+    ]
+  },
+  {
+    "id": "P048",
+    "question": "Does Jeannine's American Bakery Restaurant offer outdoor seating?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "name": "Itsuki Restaurant",
+        "outdoor_seating": false
+      },
+      {
+        "name": "Jeannine's American Bakery Restaurant",
+        "outdoor_seating": true
+      }
+    ]
+  }
+]
