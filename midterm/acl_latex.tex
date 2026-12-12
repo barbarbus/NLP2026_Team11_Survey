@@ -15,7 +15,7 @@
 \maketitle
 
 \begin{abstract}
-We report progress on a survey of methods for evaluating hallucinations in large language model outputs. The working corpus contains 124 papers, including 16 core and 108 important studies. We have prepared paper-level reading notes, a role-aware taxonomy, comparison matrices, and an evidence ledger for selected quantitative claims. An eight-page ACL-format survey draft has been compiled. Our current analysis emphasizes the distinction between world factuality and source faithfulness, and between aggregate scoring and individual-error detection. The remaining work is to audit final citations with all five team members, refine the presentation, and document actual individual contributions.
+We report progress on a survey of methods for evaluating hallucinations in large language model outputs. The working corpus contains 124 papers, including 16 core and 108 important studies. We have prepared paper-level reading notes, a role-aware taxonomy, comparison matrices, and an evidence ledger for selected quantitative claims. An eight-page ACL-format survey draft has been compiled. Our current analysis emphasizes the distinction between world factuality and source faithfulness, and between aggregate scoring and individual-error detection. Our paired field tests expose a practical failure: restoring full records reduced the number of pairs judged correctly on both variants from 23 to 13 for Qwen and from 24 to 16 for Nemo. We trace failures to incorrect field binding and inconsistent verdicts.
 \end{abstract}
 
 \section{Research Question and Scope}
@@ -35,8 +35,61 @@ Our project asks how hallucinations are defined, how they are measured, and when
 
 \paragraph{Method families have different information requirements.} Evidence methods require adequate retrieval and claim decomposition. Trained evaluators inherit supervision and domain-transfer assumptions. Self-consistency methods can operate without external evidence, but a model may repeat a stable falsehood \citep{C08,C10}. LLM judges can apply flexible rubrics yet depend on prompt wording, model version, and access to evidence. Our comparison matrix records these requirements before comparing published performance numbers.
 
-\section{Next Steps and Risks}
-We will complete the final claim-level citation audit: each number retained in the report needs a paper version, page or table, sample condition, denominator, and metric definition. The team should review the English manuscript for missing representative studies and validate the taxonomy's cross-family cases. We will then prepare final presentation slides and a contribution statement based on work actually completed by each member. The principal risk is false comparability across benchmarks with different references and labels; the report will avoid a pooled leaderboard and state these boundaries explicitly.
+\section{Our Empirical Audits}
+We combine published-label/cache reanalysis with bounded local evaluator probes. Inputs, resource hashes, exclusions, raw outputs, and frozen protocols are preserved. The analyses are not pooled.
+
+\paragraph{Label policy and aggregation.} From a fixed RAGTruth release, we sampled 90 training sources balanced across three tasks, with six good-quality responses per source. Removing spans marked \texttt{implicit\_true} changed 29 binary labels: strict positives fell from 231 to 202 of 540 responses. This derived policy ignores possibly true additions; it does not create world-factuality gold labels. Answer-level generator ranks were unchanged, although alternative aggregations reversed some pairwise orders.
+
+Before the official-split computation, we froze strict versus derived answer-error-rate and strict answer-error-rate versus mean annotated-character-fraction comparisons. Of 450 test sources, 429 complete good-quality groups were retained; 21 QA sources were excluded. Among 2,574 responses, strict and derived positives were 925 and 876. Neither principal comparison reversed any of 15 pairwise generator orders. Using 2,000 task-stratified paired source bootstraps, the strict GPT-3.5-0613 minus GPT-4-0613 error-rate difference was 0.0093, with a 95\% interval of [-0.0303, 0.0490]. The pilot reversal did not recur. Task weights differ across stages, and earlier audits had exposed the test data; this is robustness checking, not unseen confirmation or detector ranking.
+
+\paragraph{Historical-cache compatibility.} On 1,000 HaluBench DROP records, published IDs and attached labels linked released Lynx/GPT-4o caches \citep{I106}; full inference inputs were unavailable for independent input-level verification. Quoted-or-unquoted SCORE extraction yielded accuracies 0.864/0.843. The paired difference interval over 486 passage clusters was approximately [-0.0011, 0.0446]. A quoted-only parser could not read the Lynx cache. This demonstrates compatibility sensitivity, not use of that parser in the original paper. Invalid outputs require coverage accounting; hard decisions do not justify continuous-score AUROC.
+
+\paragraph{Case annotation.} We selected 100 different sources (34 question answering, 33 data-to-text and 33 summarization) and prepared blinded inputs and a 20/80 trial/formal partition. One assistant marked 1,094 statement units. At response level, 28 were faithful, 70 contained a contradiction or lacked support, and two were unresolved. Twenty-one cases were flagged for low confidence. Deliberate enrichment for difficult cases precludes a prevalence estimate. An independent human reference remains outstanding.
+
+\paragraph{Development rounds.} In round one the NLI baseline and direct judge returned decisions on all ten cases. Strict parsing left three valid question-based outputs. Round two introduced structured fields, numbered evidence and self-checking. All 28 requests were parseable, but only three cases passed cross-field checks and two could be fully scored. Twelve simple controls passed while a complex case still used evidence about Cameron to judge a claim about Bowie.
+
+\paragraph{Local evaluator development.} We implemented a MiniLM NLI baseline, a Qwen2.5-7B direct judge, and a QA prototype on ten previously inspected responses. These are not official SummaC or QAFactEval reproductions. Three development rounds separated JSON validity, answer binding, evidence identity, and semantic auditing. In the third round, fixed formatting rules excluded 14 of 76 sentence units; 59 were selected. Fifty-eight satisfied generation/source-answer constraints, but question selection did not cover every claim. For example, asking about a park count left incorrect dates in the same sentence untested.
+
+Qwen2.5-7B and Mistral-Nemo audited identical question--answer--evidence inputs, disagreeing on 12 of 54 pairs. Both could also reject a source-supported duration. Only 3/10 and 4/10 cases retained scores for every selected question, below the predeclared 8/10 rollout requirement; we did not expand this pipeline to 100 responses. Different checkpoints are not independent human truth, and greater score availability does not imply better verification. All probes used inspected development material, without detection-accuracy or ranking claims.
+
+\paragraph{Implications.} Label prevalence, generator rank, parser coverage, and evaluator reliability are separate quantities. Our assistant-produced annotations are auxiliary, not independent dual-human gold. The unresolved RAGTruth cache-index mapping remains a barrier to matched historical predictions; row-order joins are not justified.
+
+\section{Controlled Tests of Evidence Use}
+\paragraph{Design.} To test verification separately from discovering claims, we supplied the questions. We constructed 24 pairs from 32 RAGTruth data-to-text sources outside our earlier 100-source pool. Each pair shares the question and evidence. One candidate gives the correct value. The other borrows a value from another business, field or day. Eight pairs each test seating, ratings and hours. A judge passes a pair only if it accepts the correct answer and rejects the incorrect alternative. A judge accepting two mutually exclusive candidates fails this test.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lrrr}\toprule
+Judge and input & Seating & Rating & Hours\\\midrule
+Qwen, fields & 8/8 & 8/8 & 7/8\\
+Qwen, full & 2/8 & 8/8 & 3/8\\
+Nemo, fields & 8/8 & 8/8 & 8/8\\
+Nemo, full & 5/8 & 8/8 & 3/8\\\bottomrule
+\end{tabular}
+\caption{Pairs with both decisions correct. Rows use the same questions. Fields denotes selected fields and full denotes complete records.}
+\end{table}
+
+\paragraph{Evidence presentation.} Qwen2.5-7B passed 23/24 pairs with projected fields and 13/24 with full records. Mistral-Nemo went from 24/24 to 16/24. Ten Qwen pairs and eight Nemo pairs regressed, with no offsets from new successes. Both retained all rating pairs. Under full records Qwen accepted both candidates in nine pairs and rejected both in two. For Nemo these counts were six and two. All verdicts were parseable and neither judge abstained. Output coverage alone would miss these errors.
+
+MiniLM ranked the supported answer above its counterpart in 16/24 projected-field pairs and inverted eight. This compares two entailment scores under a question--answer encoding. It requires no absolute classification threshold. The count therefore measures a different outcome from the judges' paired endpoint.
+
+\paragraph{Reading the wrong field.} In P004 Monday closing was 16:00 and Friday closing was 20:00. Asked about Friday, Qwen accepted 16:00 and attributed Monday's value to Friday in its rationale. A search for the candidate string would also succeed. The verifier must bind a value to the specified day and business.
+
+\paragraph{Reading a field correctly and returning the wrong label.} In P010 Qwen correctly described outdoor seating as available, yet accepted the negative candidate. In P019 it correctly described the lack of seating and rejected the correct negative candidate. These examples motivate separate checks on locating evidence and mapping it to a verdict. A generated rationale is observable text and does not establish how the model reasoned internally.
+
+\paragraph{Wording check.} For the eight seating pairs we rewrote the question and expressed each yes/no candidate as a complete statement. Qwen's result rose from two to six successful pairs. P019 recovered while P010 still failed. The diagnostic used cases seen during error analysis. Question wording and answer expression changed together. Likewise substituting full records changed distractors, structure and position together. The results characterize the combined conditions on these cases and do not identify a causal effect of context length.
+
+\section{What the Audits Add to the Survey}
+\paragraph{Choose the quantity before comparing scores.} A team choosing a generator might want the proportion of its answers with any source conflict. A user checking a single answer needs the location of the conflict and enough evidence to correct it. An evaluator can achieve a stable system order while changing many individual labels. Our 49 changed test labels and zero reversed generator pairs illustrate how both statements can hold on the same data. Reporting the policy, unit and denominator allows a reader to reconstruct which decision is supported.
+
+\paragraph{Condition verification on discovery.} The supplied-question controls deliberately remove one of the most difficult steps in natural-answer evaluation. Consider a sentence specifying the number of parks and their opening dates. A pipeline asking only about the count can answer its own question correctly while overlooking a wrong date. Complete scoring of the selected questions is already demanding in our ten cases. It is a weaker condition than checking every factual assertion. A future reference should list the assertions before the evaluator runs, allowing separate estimates of discovery recall and of verification conditional on discovery.
+
+\paragraph{Preserve paired outcomes.} An aggregate score conceals whether a judge recovered previously missed cases under a new condition. We retained the identity and both verdicts for each pair. Every lost success in the full-record comparison was a regression with no compensating gain. Further diagnosis should vary one feature at a time: keep the words and field set fixed while moving the relevant field, or keep the full record fixed and vary only the expression of the candidate. Such comparisons would distinguish plausible explanations that remain entangled here.
+
+\paragraph{Reproducibility and transfer.} The research branch archives the field protocols, input records, gold variants, raw decisions and an offline summary script. Recomputing counts from archived judgments tests scoring and bookkeeping. A fresh inference run would also depend on the model checkpoint, prompt, serving environment and generation settings. Transfer to free-form summaries would additionally require claim selection, a reference for ambiguous cases and an explicit policy for abstentions. We therefore present the controls as a diagnostic companion to the literature taxonomy.
+
+\section{Remaining Work}
+The final survey will link each result to its protocol, input IDs, raw outputs and offline scoring procedure. We will incorporate both paired studies into the main manuscript, check the numerical evidence entries against their cited tables and document actual contributions. Extending the natural-answer comparison requires independent reference judgments, separate discovery and verification measures, and the coverage gate. If these conditions remain unmet, the empirical conclusions will stay scoped to the completed audits and controlled comparisons.
 
 \begin{thebibliography}{6}
 \bibitem[Lin et~al.(2022)]{C05} Stephanie Lin, Jacob Hilton, and Owain Evans. 2022. TruthfulQA: Measuring how models mimic human falsehoods. In \emph{ACL}.
@@ -45,5 +98,8 @@ We will complete the final claim-level citation audit: each number retained in t
 \bibitem[Zha et~al.(2023)]{C09} Yuheng Zha et~al. 2023. AlignScore: Evaluating factual consistency with a unified alignment function. In \emph{ACL}.
 \bibitem[Farquhar et~al.(2024)]{C10} Sebastian Farquhar et~al. 2024. Detecting hallucinations in large language models using semantic entropy. \emph{Nature}.
 \bibitem[Niu et~al.(2024)]{C12} Cheng Niu et~al. 2024. RAGTruth: A hallucination corpus for developing trustworthy retrieval-augmented language models. In \emph{ACL}.
+\bibitem[Ravi et~al.(2024)]{I106} Selvan Sunitha Ravi et~al. 2024. Lynx: An open source hallucination evaluation model. \emph{arXiv:2407.08488}.
 \end{thebibliography}
 \end{document}
+
+
